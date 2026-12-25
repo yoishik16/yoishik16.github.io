@@ -20,5 +20,5 @@
   },
   "stack": "Python, REST APIs, SQL, SQLite, Flask, JavaScript",
   "context": "Personal project, built with Claude Code",
-  "links": [["Try the demo", "integration-rescue-kit/"]]
+  "links": [["Try the demo", "integration-rescue-kit/"], ["Code on GitHub", "https://github.com/yoishik16/integration-rescue-kit"]]
 }

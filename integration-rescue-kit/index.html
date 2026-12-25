@@ -5,7 +5,7 @@
 <title>Integration rescue kit</title>
 <meta name="claude:search" content="An interactive demo of a data integration between an order system, a warehouse and a customer system. Switch on failures such as lost replies and outages, then compare what a simple retry script and a careful sync do to 60 orders. Below, review records that disagree and approve fixes. Also: API failure simulator, reconciliation tool, idempotency demo.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,7 +38,7 @@
   <div id="bars"></div>
   <p class="lead">The kit left no wrong orders in these runs. When a field was renamed it held 92% of orders at their last known status and raised an alert, then finished them once a person supplied the new name.</p>
   <p class="lead">One gap remains. If a timed-out request reaches the warehouse after the kit has looked for it, that order is sent twice. The record check then finds the copy.</p>
-  <p class="small">Company, systems and data are invented, and the failures were written alongside the kit, so real systems will bring surprises these runs don’t cover. This page replays recorded runs of the Python code.</p>
+  <p class="small">Company, systems and data are invented, and the failures were written alongside the kit, so real systems will bring surprises these runs don’t cover. This page replays recorded runs of the Python code. <a href="https://github.com/yoishik16/integration-rescue-kit">Read the code</a></p>
 </section>
 </main>
 <script src="runs.js"></script>
