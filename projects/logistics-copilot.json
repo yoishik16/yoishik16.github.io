@@ -19,5 +19,5 @@
   },
   "stack": "Python, SQL, Claude API, FastAPI, JavaScript",
   "context": "Personal project, built with Claude Code",
-  "links": [["Try the demo", "logistics-copilot/"]]
+  "links": [["Try the demo", "logistics-copilot/"], ["Code on GitHub", "https://github.com/yoishik16/logistics-copilot"]]
 }
