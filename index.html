@@ -4,40 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yoishik Rakshit</title>
-<meta name="claude:search" content="Personal portfolio website for an industrial engineer who builds software. Shows projects with their results, work experience, skills and contact links. The top of the page is an interactive blue and white map of Toronto collision risk where a visitor can compare speed camera layouts or place ten cameras themselves.">
+<meta name="claude:search" content="Personal portfolio website for an industrial engineer who builds software. Shows projects with their results, work experience, skills and contact links. The top of the page is an illustrated yellow parcel line that a visitor speeds up by fixing one slow workstation at a time. A map of Toronto speed cameras further down can be played with too.">
 <meta name="description" content="Yoishik Rakshit is an industrial engineering student at the University of Toronto who builds AI agents, data tools and optimization models for operations teams.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="band hero" id="top">
-  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://github.com/yoishik16">GitHub</a></nav>
-  <div class="split">
+<header class="yellow" id="top">
+  <div class="wrap">
+    <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://github.com/yoishik16">GitHub</a></nav>
     <div class="intro">
       <h1>Yoishik Rakshit</h1>
-      <p class="lead">I’m an industrial engineer who builds software. I work with the people running an operation, find what slows them down, and build the tool that fixes it.</p>
-      <p>I currently build AI agents that triage and investigate alerts at Super.com. Before that I worked at Amazon and FedEx Ground. I graduate from the University of Toronto in April 2027.</p>
-      <p class="cta"><a class="btn" href="#projects">See projects</a><a class="btn line" href="https://linkedin.com/in/yoishik-rakshit">LinkedIn</a></p>
-    </div>
-    <figure>
-      <div class="modes" role="group" aria-label="Camera layout">
-        <button id="m-city" aria-pressed="false">City’s 198 cameras</button><button id="m-model" aria-pressed="true">Model’s 150</button><button id="m-own" aria-pressed="false">Place 10 yourself</button>
+      <div>
+        <p class="lead">I’m an industrial engineer who builds software. I find what slows an operation down, then build the tool that fixes it.</p>
+        <p>Building AI agents at Super.com now. Amazon and FedEx Ground before that. Graduating from the University of Toronto in April 2027.</p>
       </div>
-      <canvas id="map" tabindex="0" role="img" aria-label="Map of Toronto drawn from collision records. Dots near a speed camera are white."></canvas>
-      <figcaption>
-        <strong id="pct">68%</strong>
-        <span id="say" aria-live="polite">of Toronto’s collision risk is within 500 m of a camera when the model picks the 150 sites.</span>
-        <span id="tools" hidden><button id="undo">Undo</button><button id="clear">Clear</button></span>
-      </figcaption>
-      <p class="key">Each dot is a 500 m square, sized by collision risk. White dots are near a camera. From <a href="#opticam">OptiCam</a>, using Toronto Open Data. The city’s list includes 49 planned cameras.</p>
-    </figure>
+    </div>
+  </div>
+  <svg id="line" role="img" aria-label="A parcel line with three workstations: sort, pack and check. Parcels pile up behind the slowest one."></svg>
+  <div class="floor">
+    <div class="wrap panel">
+      <p class="rate"><strong id="rate">19</strong><span>parcels a minute</span></p>
+      <p id="story" aria-live="polite">This line is jammed. Everything is waiting on Sort, where parcels are read by hand.</p>
+      <p class="cta"><button class="btn" id="fix">Fix Sort</button><button class="btn line" id="pause">Pause</button></p>
+    </div>
   </div>
 </header>
 <main>
 <section class="band" id="projects">
   <h2>Projects</h2>
+  <nav class="dock" aria-label="All projects"><a href="#copilot"><span>Logistics copilot</span></a><a href="#analytics-assistant"><span>Analytics assistant</span></a><a href="#opticam"><span>OptiCam</span></a><a href="#eyedentify"><span>EyeDentify</span></a><a href="#swapr"><span>Swapr</span></a><a href="#capstone"><span>Hospital capstone</span></a></nav>
 <article id="copilot"><div class="head"><h3>Logistics operations copilot</h3><p class="lead">An AI agent that finds late shipments early, explains why, and prepares the next step for a person to approve.</p></div>
 <div class="body"><dl><div><dt>Problem</dt><dd>Delivery teams often learn a parcel is late when the promised time has already passed. The warning signs were in the scan data, but someone had to know which question to ask.</dd></div><div><dt>Approach</dt><dd>SQL predicts which parcels will be late. The agent picks from seven fixed tools instead of writing its own SQL, so every query has been reviewed.</dd></div><div><dt>Safeguard</dt><dd>The agent can only propose an action. A person approves each one, with the evidence in front of them.</dd></div><div><dt>Limits</dt><dd>The carrier is fictional and all the data is synthetic. The online demo plays scripted examples and runs its queries live in the browser.</dd></div></dl><div class="chart"><h4>The detector catches more than twice as many late parcels</h4><div class="bar hit"><span>Delay detector</span><b>83%</b><i style="width:100.0%"></i></div><div class="bar"><span>Adding up standard times</span><b>36%</b><i style="width:43.4%"></i></div><p>Share of late shipments caught on simulated networks. The detector also raises more false alarms: 14% of its flags are wrong, against 5%.</p></div></div>
 <p class="meta"><span>Personal project, built with Claude Code, 2026</span><span>Python, SQL, Claude API, FastAPI, JavaScript</span><a href="logistics-copilot/">Try the demo</a> <a href="https://github.com/yoishik16/logistics-copilot">Code on GitHub</a></p></article>
@@ -45,7 +43,19 @@
 <div class="body"><dl><div><dt>Problem</dt><dd>Tools that turn English into SQL let anyone query a database. When the query is wrong, a person who doesn’t read SQL has no way to tell.</dd></div><div><dt>Approach</dt><dd>Claude writes the query. Code then checks it against what is known about the data: inconsistent spellings, mixed units, repeated weekly counts, undocumented codes and joins that count rows twice.</dd></div><div><dt>Safeguard</dt><dd>A stopped query goes back with the reason. After three failed drafts, the reader gets no number instead of a wrong one.</dd></div><div><dt>Limits</dt><dd>The company is fictional and all the data is synthetic. The checks can’t tell when a query answers a different question from the one asked.</dd></div></dl><div class="chart"><h4>The checks stopped 43 of 48 wrong answers of the kinds they look for</h4><div class="bar"><span>Inconsistent spelling</span><b>100%</b><i style="width:100.0%"></i></div><div class="bar"><span>Value that doesn’t exist</span><b>100%</b><i style="width:100.0%"></i></div><div class="bar"><span>Weekly counts added up</span><b>100%</b><i style="width:100.0%"></i></div><div class="bar"><span>Mixed units</span><b>100%</b><i style="width:100.0%"></i></div><div class="bar hit"><span>Join repeats rows</span><b>61.5%</b><i style="width:61.5%"></i></div><div class="bar"><span>Other kinds of mistake</span><b>0%</b><i style="width:0.0%"></i></div><p>Share stopped among 84 deliberately broken queries that still ran and gave a wrong answer. None of 24 correct queries was stopped.</p></div></div>
 <p class="meta"><span>Personal project, built with Claude Code, 2026</span><span>Python, LangChain, SQL, Streamlit, Claude API</span><a href="https://github.com/yoishik16/genai-analytics-assistant">Code on GitHub</a></p></article>
 <article id="opticam"><div class="head"><h3>OptiCam</h3><p class="lead">Where should Toronto put its speed cameras? We mapped the city's collision records onto a 500 m grid and solved for the camera sites that sit near the most risk.</p></div>
-<div class="body"><dl><div><dt>Problem</dt><dd>How well do the city's speed cameras line up with the places where collisions happen?</dd></div><div><dt>My part</dt><dd>Cleaning and merging the collision, weather and camera data, the exploratory analysis, the optimization model and its sensitivity runs.</dd></div><div><dt>Result</dt><dd>150 sites chosen by the model cover 68% of weighted collision risk. The 198 on the city's list cover 27%.</dd></div><div><dt>Limits</dt><dd>Covered means within 500 m of a camera. The model measures reach, not how many crashes a camera would prevent.</dd></div></dl><div class="chart"><h4>Doubling a camera's reach matters more than adding 100 cameras</h4><div class="bar"><span>250 cameras, 500 m reach</span><b>85.1%</b><i style="width:100.0%"></i></div><div class="bar hit"><span>150 cameras, 500 m reach</span><b>68.1%</b><i style="width:80.0%"></i></div><div class="bar"><span>250 cameras, 250 m reach</span><b>46.5%</b><i style="width:54.6%"></i></div><div class="bar"><span>150 cameras, 250 m reach</span><b>34.5%</b><i style="width:40.5%"></i></div><p>Share of weighted collision risk covered. The highlighted run is the one on the map above.</p></div></div>
+<div class="body"><dl><div><dt>Problem</dt><dd>How well do the city's speed cameras line up with the places where collisions happen?</dd></div><div><dt>My part</dt><dd>Cleaning and merging the collision, weather and camera data, the exploratory analysis, the optimization model and its sensitivity runs.</dd></div><div><dt>Result</dt><dd>150 sites chosen by the model cover 68% of weighted collision risk. The 198 on the city's list cover 27%.</dd></div><div><dt>Finding</dt><dd>Doubling each camera's reach raised coverage more than adding 100 cameras did.</dd></div><div><dt>Limits</dt><dd>Covered means within 500 m of a camera. The model measures reach, not how many crashes a camera would prevent.</dd></div></dl><figure class="mapfig">
+  <div class="modes" role="group" aria-label="Camera layout">
+    <button id="m-city" aria-pressed="false">City’s 198 cameras</button><button id="m-model" aria-pressed="true">Model’s 150</button><button id="m-own" aria-pressed="false">Place 10 yourself</button>
+  </div>
+  <canvas id="map" tabindex="0" role="img" aria-label="Map of Toronto drawn from collision records. Dots near a speed camera are white."></canvas>
+  <figcaption>
+    <strong id="pct">68%</strong>
+    <span id="say" aria-live="polite">of Toronto’s collision risk is within 500 m of a camera when the model picks the 150 sites.</span>
+    <span id="tools" hidden><button id="undo">Undo</button><button id="clear">Clear</button></span>
+  </figcaption>
+  <p class="key">Each dot is a 500 m square, sized by collision risk. White dots are near a camera. Data from Toronto Open Data. The city’s list includes 49 planned cameras.</p>
+</figure>
+</div>
 <p class="meta"><span>Team project, University of Toronto, 2025</span><span>Python, PuLP, GeoPandas, pandas, scikit-learn</span><a href="https://github.com/AnitraRoy/OptiCam">Code on GitHub</a></p></article>
 <article id="eyedentify"><div class="head"><h3>EyeDentify</h3><p class="lead">A model that reads retinal scans and sorts them into three diseases or healthy, trained on 12,000 images.</p></div>
 <div class="body"><dl><div><dt>Problem</dt><dd>Reading optical coherence tomography scans by hand is slow and prone to error.</dd></div><div><dt>My part</dt><dd>The data pipeline: removing corrupt files, checking labels, resizing and normalizing, and splitting so every class is evenly represented.</dd></div><div><dt>Result</dt><dd>ResNet-18 reached 91.3% test accuracy. It beat both the deeper networks and the classical baseline.</dd></div><div><dt>Limits</dt><dd>This is a course project on public data. It has not been tested in a clinic.</dd></div></dl><div class="chart"><h4>The smaller network won</h4><div class="bar hit"><span>ResNet-18</span><b>91.3%</b><i style="width:100.0%"></i></div><div class="bar"><span>VGG-11</span><b>80.4%</b><i style="width:88.1%"></i></div><div class="bar"><span>AlexNet</span><b>78.8%</b><i style="width:86.3%"></i></div><div class="bar"><span>VGG-16</span><b>78.1%</b><i style="width:85.5%"></i></div><div class="bar"><span>ResNet-50</span><b>72%</b><i style="width:78.9%"></i></div><div class="bar"><span>SVM baseline</span><b>54.4%</b><i style="width:59.6%"></i></div><p>Test accuracy across four balanced classes, where guessing would score 25%.</p></div></div>
@@ -69,11 +79,12 @@
   </dl>
 </section>
 </main>
-<footer class="band hero" id="contact">
+<footer class="band yellow" id="contact">
   <h2>Contact</h2>
   <p class="lead">I’m looking for full-time roles starting after April 2027. Email is the fastest way to reach me.</p>
   <p class="cta"><a class="btn" href="mailto:yoishik16@gmail.com">yoishik16@gmail.com</a><a class="btn line" href="https://linkedin.com/in/yoishik-rakshit">LinkedIn</a><a class="btn line" href="https://github.com/yoishik16">GitHub</a></p>
 </footer>
+<script src="line.js"></script>
 <script src="map-data.js"></script>
 <script src="map.js"></script>
 </body>

@@ -44,7 +44,7 @@
       if (cursor) cx.strokeRect(px(cursor[0]) - step, px(cursor[1]) - step, step * 2, step * 2);
     }
     cx.fillStyle = '#fff';
-    cx.font = `600 ${w < 480 ? 13 : 15}px Overpass, Arial, sans-serif`;
+    cx.font = `600 ${w < 480 ? 13 : 15}px Archivo, Arial, sans-serif`;
     cx.fillText('Lake Ontario', px(52), px(50));
   };
   const ease = () => {

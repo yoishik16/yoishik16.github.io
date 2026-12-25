@@ -6,18 +6,34 @@
   "year": "2025",
   "summary": "Where should Toronto put its speed cameras? We mapped the city's collision records onto a 500 m grid and solved for the camera sites that sit near the most risk.",
   "points": [
-    ["Problem", "How well do the city's speed cameras line up with the places where collisions happen?"],
-    ["My part", "Cleaning and merging the collision, weather and camera data, the exploratory analysis, the optimization model and its sensitivity runs."],
-    ["Result", "150 sites chosen by the model cover 68% of weighted collision risk. The 198 on the city's list cover 27%."],
-    ["Limits", "Covered means within 500 m of a camera. The model measures reach, not how many crashes a camera would prevent."]
+    [
+      "Problem",
+      "How well do the city's speed cameras line up with the places where collisions happen?"
+    ],
+    [
+      "My part",
+      "Cleaning and merging the collision, weather and camera data, the exploratory analysis, the optimization model and its sensitivity runs."
+    ],
+    [
+      "Result",
+      "150 sites chosen by the model cover 68% of weighted collision risk. The 198 on the city's list cover 27%."
+    ],
+    [
+      "Finding",
+      "Doubling each camera's reach raised coverage more than adding 100 cameras did."
+    ],
+    [
+      "Limits",
+      "Covered means within 500 m of a camera. The model measures reach, not how many crashes a camera would prevent."
+    ]
   ],
-  "chart": {
-    "title": "Doubling a camera's reach matters more than adding 100 cameras",
-    "unit": "%",
-    "bars": [["250 cameras, 500 m reach", 85.1], ["150 cameras, 500 m reach", 68.1, 1], ["250 cameras, 250 m reach", 46.5], ["150 cameras, 250 m reach", 34.5]],
-    "note": "Share of weighted collision risk covered. The highlighted run is the one on the map above."
-  },
   "stack": "Python, PuLP, GeoPandas, pandas, scikit-learn",
   "context": "Team project, University of Toronto",
-  "links": [["Code on GitHub", "https://github.com/AnitraRoy/OptiCam"]]
+  "links": [
+    [
+      "Code on GitHub",
+      "https://github.com/AnitraRoy/OptiCam"
+    ]
+  ],
+  "map": true
 }

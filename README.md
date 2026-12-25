@@ -3,6 +3,7 @@
 Portfolio site. Plain HTML, CSS and JavaScript with no dependencies.
 
 - `projects/*.json`: one file per project. Set `featured` to `true` for a full write-up with a chart; `order` sorts highest first.
+- `line.js`: the parcel line at the top of the page. `parts-map.html` and `map.js`: the OptiCam map.
 - `experience.json`: work history.
 - `node build.mjs`: rebuilds `index.html` after a change.
 - `tools/map_data.py`: regenerates `map-data.js` from the [OptiCam](https://github.com/AnitraRoy/OptiCam) results.

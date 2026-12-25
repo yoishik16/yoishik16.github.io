@@ -17,14 +17,18 @@ const chart = c => {
 };
 
 const featured = p => `<article id="${esc(p.id)}"><div class="head"><h3>${esc(p.name)}</h3><p class="lead">${esc(p.summary)}</p></div>
-<div class="body"><dl>${p.points.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>${p.chart ? chart(p.chart) : ''}</div>
+<div class="body"><dl>${p.points.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>${p.map ? read(at('parts-map.html'), 'utf8') : p.chart ? chart(p.chart) : ''}</div>
 <p class="meta"><span>${esc(p.context)}, ${esc(p.year)}</span><span>${esc(p.stack)}</span>${links(p)}</p></article>`;
 
 const small = p => `<li id="${esc(p.id)}"><h3>${esc(p.name)}</h3><div><p>${esc(p.summary)}</p><p class="meta"><span>${esc(p.context)}, ${esc(p.year.toLowerCase())}</span><span>${esc(p.stack)}</span>${links(p)}</p></div></li>`;
 
 const job = j => `<article class="job"><div><h3>${esc(j.org)}</h3><p>${esc(j.role)}</p><p>${esc(j.when)}</p></div><ul>${j.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>`;
 
+// Each project is also a parcel at the top of the section; `short` is its label.
+const parcel = p => `<a href="#${esc(p.id)}"><span>${esc(p.short || p.name)}</span></a>`;
+
 const fill = {
+  DOCK: projects.map(parcel).join(''),
   FEATURED: projects.filter(p => p.featured).map(featured).join('\n'),
   MORE: `<ul class="more">${projects.filter(p => !p.featured).map(small).join('\n')}</ul>`,
   JOBS: json('experience.json').map(job).join('\n'),

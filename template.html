@@ -4,40 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yoishik Rakshit</title>
-<meta name="claude:search" content="Personal portfolio website for an industrial engineer who builds software. Shows projects with their results, work experience, skills and contact links. The top of the page is an interactive blue and white map of Toronto collision risk where a visitor can compare speed camera layouts or place ten cameras themselves.">
+<meta name="claude:search" content="Personal portfolio website for an industrial engineer who builds software. Shows projects with their results, work experience, skills and contact links. The top of the page is an illustrated yellow parcel line that a visitor speeds up by fixing one slow workstation at a time. A map of Toronto speed cameras further down can be played with too.">
 <meta name="description" content="Yoishik Rakshit is an industrial engineering student at the University of Toronto who builds AI agents, data tools and optimization models for operations teams.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="band hero" id="top">
-  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://github.com/yoishik16">GitHub</a></nav>
-  <div class="split">
+<header class="yellow" id="top">
+  <div class="wrap">
+    <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://github.com/yoishik16">GitHub</a></nav>
     <div class="intro">
       <h1>Yoishik Rakshit</h1>
-      <p class="lead">I’m an industrial engineer who builds software. I work with the people running an operation, find what slows them down, and build the tool that fixes it.</p>
-      <p>I currently build AI agents that triage and investigate alerts at Super.com. Before that I worked at Amazon and FedEx Ground. I graduate from the University of Toronto in April 2027.</p>
-      <p class="cta"><a class="btn" href="#projects">See projects</a><a class="btn line" href="https://linkedin.com/in/yoishik-rakshit">LinkedIn</a></p>
-    </div>
-    <figure>
-      <div class="modes" role="group" aria-label="Camera layout">
-        <button id="m-city" aria-pressed="false">City’s 198 cameras</button><button id="m-model" aria-pressed="true">Model’s 150</button><button id="m-own" aria-pressed="false">Place 10 yourself</button>
+      <div>
+        <p class="lead">I’m an industrial engineer who builds software. I find what slows an operation down, then build the tool that fixes it.</p>
+        <p>Building AI agents at Super.com now. Amazon and FedEx Ground before that. Graduating from the University of Toronto in April 2027.</p>
       </div>
-      <canvas id="map" tabindex="0" role="img" aria-label="Map of Toronto drawn from collision records. Dots near a speed camera are white."></canvas>
-      <figcaption>
-        <strong id="pct">68%</strong>
-        <span id="say" aria-live="polite">of Toronto’s collision risk is within 500 m of a camera when the model picks the 150 sites.</span>
-        <span id="tools" hidden><button id="undo">Undo</button><button id="clear">Clear</button></span>
-      </figcaption>
-      <p class="key">Each dot is a 500 m square, sized by collision risk. White dots are near a camera. From <a href="#opticam">OptiCam</a>, using Toronto Open Data. The city’s list includes 49 planned cameras.</p>
-    </figure>
+    </div>
+  </div>
+  <svg id="line" role="img" aria-label="A parcel line with three workstations: sort, pack and check. Parcels pile up behind the slowest one."></svg>
+  <div class="floor">
+    <div class="wrap panel">
+      <p class="rate"><strong id="rate">19</strong><span>parcels a minute</span></p>
+      <p id="story" aria-live="polite">This line is jammed. Everything is waiting on Sort, where parcels are read by hand.</p>
+      <p class="cta"><button class="btn" id="fix">Fix Sort</button><button class="btn line" id="pause">Pause</button></p>
+    </div>
   </div>
 </header>
 <main>
 <section class="band" id="projects">
   <h2>Projects</h2>
+  <nav class="dock" aria-label="All projects"><!--DOCK--></nav>
 <!--FEATURED-->
 <!--MORE-->
 </section>
@@ -55,11 +53,12 @@
   </dl>
 </section>
 </main>
-<footer class="band hero" id="contact">
+<footer class="band yellow" id="contact">
   <h2>Contact</h2>
   <p class="lead">I’m looking for full-time roles starting after April 2027. Email is the fastest way to reach me.</p>
   <p class="cta"><a class="btn" href="mailto:yoishik16@gmail.com">yoishik16@gmail.com</a><a class="btn line" href="https://linkedin.com/in/yoishik-rakshit">LinkedIn</a><a class="btn line" href="https://github.com/yoishik16">GitHub</a></p>
 </footer>
+<script src="line.js"></script>
 <script src="map-data.js"></script>
 <script src="map.js"></script>
 </body>
