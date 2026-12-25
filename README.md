@@ -8,3 +8,4 @@ Portfolio site. Plain HTML, CSS and JavaScript with no dependencies.
 - `node build.mjs`: rebuilds `index.html` after a change.
 - `tools/map_data.py`: regenerates `map-data.js` from the [OptiCam](https://github.com/AnitraRoy/OptiCam) results.
 - `logistics-copilot/`: static demo of the logistics operations copilot, on synthetic data.
+- `integration-rescue-kit/`: static demo of the integration rescue kit, replaying recorded runs on invented data.

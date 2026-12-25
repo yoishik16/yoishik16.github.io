@@ -1,0 +1,24 @@
+{
+  "order": 108,
+  "featured": true,
+  "id": "rescue-kit",
+  "name": "Integration rescue kit",
+  "short": "Rescue kit",
+  "year": "2026",
+  "summary": "Keeps order, warehouse and customer systems in step when the connections between them fail, and finds the records that already disagree.",
+  "points": [
+    ["Problem", "When a reply gets lost between two systems, nobody knows if the work was done. Try again and the order may ship twice. Don’t, and it may never ship."],
+    ["Approach", "The kit writes down each step before taking it, and looks an order up before sending it again. It can be stopped at any moment and carry on where it left off."],
+    ["Safeguard", "Mismatched records are shown side by side, and a person approves each fix. If a field is missing, the kit holds the record and asks. It never guesses."],
+    ["Limits", "The company, systems and data are invented, and the failures were written alongside the kit. A request that arrives very late can still be sent twice, and the record check then finds it."]
+  ],
+  "chart": {
+    "title": "The quiet failures are the ones a retry script misses",
+    "unit": "%",
+    "bars": [["Warehouse goes down", 0], ["Orders change mid-read", 2.9], ["The sync crashes", 3.1], ["Replies get lost", 12.2, 1]],
+    "note": "Share of 1,800 simulated orders that a simple retry script left duplicated or unsent. The rescue kit left none in the same runs."
+  },
+  "stack": "Python, REST APIs, SQL, SQLite, Flask, JavaScript",
+  "context": "Personal project, built with Claude Code",
+  "links": [["Try the demo", "integration-rescue-kit/"]]
+}

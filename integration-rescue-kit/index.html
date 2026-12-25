@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Integration rescue kit</title>
+<meta name="claude:search" content="An interactive demo of a data integration between an order system, a warehouse and a customer system. Switch on failures such as lost replies and outages, then compare what a simple retry script and a careful sync do to 60 orders. Below, review records that disagree and approve fixes. Also: API failure simulator, reconciliation tool, idempotency demo.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band sky">
+  <h1>Integration rescue kit</h1>
+  <p class="lead">A company takes orders in one system, ships from a second and answers customers from a third. Break the connections between them and see what happens to 60 orders.</p>
+  <h2 id="q">What goes wrong this morning?</h2>
+  <div id="faults" role="group" aria-labelledby="q"></div>
+</header>
+
+<main>
+<section class="band" id="race">
+  <div class="two" id="boards" aria-live="polite"></div>
+  <div id="alert" hidden></div>
+  <div id="story"></div>
+</section>
+
+<section class="band navy">
+  <h2>Then find what already disagrees</h2>
+  <p class="lead">Most rescues start with years of mismatched records. The kit reads all three systems and shows the evidence side by side. It fixes nothing until a person approves.</p>
+  <div class="desk">
+    <div id="list" role="group" aria-label="Problems found"></div>
+    <div id="case" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band">
+  <h2>How often each failure caused a wrong order</h2>
+  <p class="lead">Share of 1,800 orders left wrong, across 30 simulated mornings per failure. The retry script copes well with the loud failures. The quiet ones get past it.</p>
+  <div id="bars"></div>
+  <p class="lead">The kit left no wrong orders in these runs. When a field was renamed it held 92% of orders at their last known status and raised an alert, then finished them once a person supplied the new name.</p>
+  <p class="lead">One gap remains. If a timed-out request reaches the warehouse after the kit has looked for it, that order is sent twice. The record check then finds the copy.</p>
+  <p class="small">Company, systems and data are invented, and the failures were written alongside the kit, so real systems will bring surprises these runs don’t cover. This page replays recorded runs of the Python code.</p>
+</section>
+</main>
+<script src="runs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
