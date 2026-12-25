@@ -19,6 +19,6 @@
     "note": "Share of 508 randomly picked Toronto house lots where the tool found a spot with no clear rule break, leaving what’s already there in place."
   },
   "stack": "JavaScript, SVG, ArcGIS REST, computational geometry, GitHub Actions",
-  "context": "Personal project, built with Claude Code",
+  "context": "Personal project",
   "links": [["Try it on an address", "setback/"], ["Code on GitHub", "https://github.com/yoishik16/setback"]]
 }

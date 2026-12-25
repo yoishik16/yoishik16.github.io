@@ -19,6 +19,6 @@
     "note": "Share of 1,800 simulated orders that a simple retry script left duplicated or unsent. The rescue kit left none in the same runs."
   },
   "stack": "Python, REST APIs, SQL, SQLite, Flask, JavaScript",
-  "context": "Personal project, built with Claude Code",
+  "context": "Personal project",
   "links": [["Try the demo", "integration-rescue-kit/"], ["Code on GitHub", "https://github.com/yoishik16/integration-rescue-kit"]]
 }

@@ -40,7 +40,7 @@
     "note": "Share of late shipments caught on simulated networks. The detector also raises more false alarms: 14% of its flags are wrong, against 5%."
   },
   "stack": "Python, SQL, Claude API, FastAPI, JavaScript",
-  "context": "Personal project, built with Claude Code",
+  "context": "Personal project",
   "links": [
     [
       "Try the demo",

@@ -56,7 +56,7 @@
     "note": "Share stopped among 84 deliberately broken queries that still ran and gave a wrong answer. None of 24 correct queries was stopped."
   },
   "stack": "Python, LangChain, SQL, Streamlit, Claude API",
-  "context": "Personal project, built with Claude Code",
+  "context": "Personal project",
   "links": [
     [
       "Code on GitHub",
