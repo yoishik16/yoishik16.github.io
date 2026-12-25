@@ -1,0 +1,55 @@
+{
+  "order": 114,
+  "featured": true,
+  "id": "onboarding-desk",
+  "name": "Onboarding desk",
+  "short": "Onboarding",
+  "year": "2026",
+  "summary": "Gets merchants approved and live on a payment platform. It tracks every check, catches bad paperwork, and shows who each day was spent waiting on.",
+  "points": [
+    [
+      "Problem",
+      "A merchant can’t take payments until a stack of documents and checks is done. Most trackers show ticks. They don’t show whether the tick was earned, or whose turn it is."
+    ],
+    [
+      "Approach",
+      "Every business day is marked as waiting on the team, the merchant or a partner. The desk writes the request email, times each step and builds the weekly update."
+    ],
+    [
+      "Safeguard",
+      "Twelve checks read each file again after every change, such as a bank letter in another company’s name or a sign-off with steps still open. Each one shows its facts."
+    ],
+    [
+      "Limits",
+      "It’s for one person or a very small team, and saves only in the browser. It organizes the work. It doesn’t run identity or sanctions checks, or approve anyone."
+    ]
+  ],
+  "stack": "JavaScript, CSV import and export for Notion and Sheets, Node tests, GitHub Actions",
+  "context": "Personal project",
+  "links": [
+    [
+      "Open the desk",
+      "onboarding-desk/"
+    ]
+  ],
+  "chart": {
+    "title": "The practice desk’s days went mostly to its own team",
+    "unit": "%",
+    "bars": [
+      [
+        "Waiting on us",
+        56,
+        1
+      ],
+      [
+        "Waiting on the merchant",
+        43
+      ],
+      [
+        "Waiting on a partner",
+        1
+      ]
+    ],
+    "note": "Share of 241 business days for 11 invented merchants. The desk works out the same split for yours."
+  }
+}
