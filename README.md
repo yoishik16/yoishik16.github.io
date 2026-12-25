@@ -10,3 +10,4 @@ Portfolio site. Plain HTML, CSS and JavaScript with no dependencies.
 - `logistics-copilot/`: static demo of the logistics operations copilot, on synthetic data.
 - `integration-rescue-kit/`: static demo of the integration rescue kit, replaying recorded runs on invented data.
 - `setback/`: the Toronto zoning checker, a copy of the app without its tests.
+- `storm-pricing/`: the Florida flood pricing model, a copy of the page in that project's repository.

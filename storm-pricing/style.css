@@ -1,0 +1,64 @@
+@font-face{font-family:Rokkitt;src:url(fonts/rokkitt-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Rokkitt;src:url(fonts/rokkitt-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Gudea;src:url(fonts/gudea-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Gudea;src:url(fonts/gudea-latin-700-normal.woff2);font-weight:700}
+:root{--ink:#14263d;--soft:#4c5d72;--rule:#c5ced9;--blue:#1d6fa5;--pale:#9cc4de;--grey:#d5dbe3;--red:#c4452d;--sea:#e9f1f6;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.5 Gudea,Verdana,sans-serif}
+header,main{max-width:1060px;margin:0 auto;padding:0 24px}
+header{padding-top:28px}
+a{color:#155a88}
+h1,h2{font-family:Rokkitt,Georgia,serif;font-weight:700;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,76px);margin:26px 0 14px;max-width:15ch}
+h2{font-size:34px;margin:0 0 12px}
+.who{margin:0;color:var(--soft)}
+.lead{font-size:21px;max-width:62ch;margin:0 0 34px}
+section{padding:34px 0;border-top:3px double var(--ink)}
+section>p,section>ol,section>ul:not(.key),.memo li{max-width:70ch}
+li{margin:.35em 0}
+ol,ul{padding-left:1.3em}
+.note{color:var(--soft);min-height:3em}
+button{font:700 17px Gudea,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--ink);border-radius:0;padding:9px 14px;min-height:44px;cursor:pointer}
+.tabs{display:flex;flex-wrap:wrap}
+.tabs button{margin:0 -1.5px -1.5px 0}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;align-items:start}
+#map{width:100%;display:block}
+#map path{stroke:#fff;stroke-width:1.2;fill:#f1f3f6;cursor:pointer}
+#map path.Write,i.write{fill:var(--blue);background:var(--blue)}
+#map path.Only,i.maybe{fill:var(--pale);background:var(--pale)}
+#map path.Leave,i.leave{fill:var(--grey);background:var(--grey)}
+#map path.none{cursor:default}
+i.none{background:#f1f3f6;border:1px solid var(--rule)}
+#map path:hover:not(.none),#map path:focus{stroke:var(--ink);stroke-width:2.5}
+#map path.on{stroke:var(--ink);stroke-width:3.5}
+#map path:focus{outline:none}
+.key{list-style:none;padding:0;margin:12px 0;font-size:16px}
+.key.row{display:flex;flex-wrap:wrap;gap:6px 24px}
+.key i{display:inline-block;width:14px;height:14px;margin-right:9px;vertical-align:-1px}
+i.high{background:var(--red)}i.low{background:var(--blue)}
+#detail{background:var(--sea);padding:22px 24px}
+#detail h3{font:700 28px/1.1 Rokkitt,serif;margin:0}
+#detail .call{margin:4px 0 14px}
+table{border-collapse:collapse;width:100%;font-size:17px;font-variant-numeric:tabular-nums}
+td,th{padding:6px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+td+td,th+th{text-align:right;padding-left:16px;white-space:nowrap}
+tr.sum td{font-weight:700;border-bottom:2px solid var(--ink)}
+#back .best td{font-weight:700}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px 40px}
+.controls label{display:grid;grid-template-columns:1fr auto;gap:0 12px}
+.controls input{grid-column:1/-1;width:100%;height:32px;accent-color:var(--blue);margin:0}
+.controls output{font-weight:700}
+.totals{font-size:21px;max-width:62ch;margin:24px 0 16px;min-height:3em}
+.scroll{overflow-x:auto}
+#years{width:100%;min-width:680px;display:block;font:14px Gudea,sans-serif}
+#years text{fill:var(--soft)}
+#years .val{fill:var(--ink);font-weight:700}
+details{margin-top:10px}summary{cursor:pointer;padding:8px 0}
+#yearTable{max-width:460px}
+.get{padding-bottom:60px}
+.button{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:13px 20px;margin-right:18px}
+.get p{color:var(--soft);font-size:16px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;padding:8px 11px;font-size:15px;line-height:1.35;max-width:240px;z-index:5}
+@media(max-width:760px){.split{grid-template-columns:1fr}h2{font-size:30px}body{font-size:17px}td+td,th+th{padding-left:10px}#back th+th{white-space:normal}}

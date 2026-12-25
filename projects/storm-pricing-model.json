@@ -1,0 +1,24 @@
+{
+  "order": 116,
+  "featured": true,
+  "id": "storm-pricing-model",
+  "name": "Storm pricing model",
+  "short": "Storm pricing",
+  "year": "2026",
+  "summary": "Which Florida homes could a private flood insurer cover for less than the government program and still make money? Priced from 16 years of public claims.",
+  "points": [
+    ["Problem", "A few big storms cause most flood losses, so quiet years make risky homes look cheap to insure."],
+    ["Approach", "The price blends 16 years of FEMA claims with FEMA’s own full-risk price, then adds costs, profit and money held for a bad year. You can change every assumption on the page or in Excel."],
+    ["Result", "Homes in lower-risk zones cost far less in claims than they pay. From 2022 to 2025, through hurricanes Ian, Helene and Milton, claims came to 37% of premium."],
+    ["Limits", "It prices the average home in a county, not a specific house. A plain zone rule beat the full model in testing, so the recommendation starts there."]
+  ],
+  "chart": {
+    "title": "High-risk homes cost far more than they paid in",
+    "unit": "%",
+    "bars": [["A and V zones", 421], ["Every home", 295], ["AH and X zones only", 37, 1]],
+    "note": "Claims as a share of premium, 2022–25, for Florida single-family homes in the government flood program. Losses are in 2025 dollars."
+  },
+  "stack": "Excel, Python, pandas, JavaScript, SVG, pytest",
+  "context": "Personal project",
+  "links": [["Open the model", "storm-pricing/"], ["Code on GitHub", "https://github.com/yoishik16/storm-pricing-model"]]
+}

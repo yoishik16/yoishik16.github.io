@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storm pricing model: Florida flood insurance</title>
+<meta name="description" content="Which Florida homes could a private insurer cover for less than the government flood program, priced from FEMA's public claims records.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath fill='%23c4452d' d='M0 0h10v10H0z'/%3E%3Cpath d='M3 3h4v4H3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="who"><a href="https://yoishik16.github.io/">Yoishik Rakshit</a> · Storm pricing model</p>
+  <h1>Florida’s dull flood risks are the ones worth insuring</h1>
+  <p class="lead">Most flood insurance in Florida comes from a government program. This model uses 16 years of its records to work out which homes a private insurer could cover for less and still make money.</p>
+</header>
+
+<main>
+<section class="memo" aria-labelledby="rec">
+  <h2 id="rec">Recommendation</h2>
+  <ol>
+    <li><b>Start with X and AH zones, where floods are rare or shallow.</b> Over 2010–25, zone X homes cost <span id="lrx"></span> of their premium in claims and zone AH homes <span id="lrah"></span>. High-risk A zones cost <span id="lra"></span>.</li>
+    <li><b>Stay out of A and V zones, however cheap they look.</b> Claims there were tiny from 2010 to 2015. In 2022 and 2024, claims in A zones came to more than 7 and 9 times the premium.</li>
+    <li><b>Open in <span id="top"></span> first.</b> With the settings below, these offer the most margin. Cap how many homes you take in any one county, because one storm can hit them all.</li>
+  </ol>
+  <p>There's a reason to move now. Florida is phasing in a rule that customers of Citizens, the state-backed insurer, must buy flood cover if their policy covers wind. It reaches every property <a href="https://www.gao.gov/assets/gao-27-108012.pdf">by January 2027</a>.</p>
+</section>
+
+<section aria-labelledby="where">
+  <h2 id="where">Where could you win?</h2>
+  <div class="tabs" role="group" aria-label="Flood zone"></div>
+  <p id="zoneNote" class="note"></p>
+  <div class="split">
+    <div>
+      <svg id="map" viewBox="-4 -4 648 608" role="group" aria-label="Map of Florida counties"></svg>
+      <ul class="key">
+        <li><i class="write"></i>Write: you can undercut the government price</li>
+        <li><i class="maybe"></i>Only if history holds</li>
+        <li><i class="leave"></i>Leave: it can't be done</li>
+        <li><i class="none"></i>Under 500 homes</li>
+      </ul>
+    </div>
+    <div id="detail" aria-live="polite"></div>
+  </div>
+</section>
+
+<section aria-labelledby="set">
+  <h2 id="set">Change the assumptions</h2>
+  <p>These are my judgement, not data. The first one matters most.</p>
+  <div class="controls"></div>
+  <p class="totals" id="totals" aria-live="polite"></p>
+  <button type="button" id="reset">Put them back</button>
+</section>
+
+<section aria-labelledby="yrs">
+  <h2 id="yrs">Quiet years hide the risk</h2>
+  <p>Claims paid as a share of premium, by year. Above 100%, premiums didn't cover the claims.</p>
+  <ul class="key row"><li><i class="high"></i>High-risk zones (A and V)</li><li><i class="low"></i>Lower-risk zones (AH and X)</li></ul>
+  <div class="scroll"><svg id="years" viewBox="0 0 900 330" role="img" aria-label="Claims as a share of premium by year for high-risk and lower-risk zones. The numbers are in the table below."></svg></div>
+  <details><summary>See the numbers</summary><table id="yearTable"></table></details>
+</section>
+
+<section aria-labelledby="test">
+  <h2 id="test">Would it have worked?</h2>
+  <p>I picked homes using only claims up to 2021, then checked what happened in 2022–25, the years of hurricanes Ian, Helene and Milton.</p>
+  <div class="scroll"><table id="back"></table></div>
+  <p>The model did well at its default setting and badly when it trusted the claims record more. The quiet years before 2022 had taught it that high-risk homes were cheap. The simple zone rule beat every version, so it comes first in the recommendation.</p>
+</section>
+
+<section aria-labelledby="how">
+  <h2 id="how">How the price is built</h2>
+  <ol>
+    <li><b>Claims view.</b> Average loss per home in each zone, in 2025 dollars, spread across counties in proportion to FEMA's own price. A county with a worse record gets its own higher figure.</li>
+    <li><b>FEMA view.</b> FEMA's published full-risk price for the same homes, times the share assumed to pay losses.</li>
+    <li><b>Expected loss.</b> A blend of the two, set by the trust slider.</li>
+    <li><b>Price you need.</b> Expected loss, plus claim handling, running costs, profit, and the cost of holding money for a year as bad as the zone's two worst.</li>
+    <li><b>Price that wins.</b> What homeowners pay the government program today, fees included, less a discount.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="lim">
+  <h2 id="lim">What it can't tell you</h2>
+  <ul>
+    <li>It prices the average home in a county and zone, not a particular house. Elevation and distance to water matter a lot.</li>
+    <li>Sixteen years is short for hurricanes. A county with few claims may only have been lucky.</li>
+    <li>Homes that buy flood cover aren't typical, and customers who switch may differ from those who stay.</li>
+    <li>It leaves out reinsurance contracts, state approval and what competing private insurers charge.</li>
+  </ul>
+  <p>It's a student project, not a filed rate or insurance advice.</p>
+</section>
+
+<section class="get">
+  <a class="button" href="florida_flood_pricing.xlsx" download>Download the Excel model</a>
+  <a href="https://github.com/yoishik16/storm-pricing-model">Code on GitHub</a>
+  <p>Data: FEMA's <a href="https://www.fema.gov/about/openfema/data-sets">NFIP claims and policies</a>, version 3, downloaded December 25, 2026. Single-family homes only. FEMA hasn't reviewed or endorsed this. County outlines are from the US Census Bureau.</p>
+</section>
+</main>
+<div id="tip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
