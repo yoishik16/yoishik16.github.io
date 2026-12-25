@@ -1,0 +1,24 @@
+{
+  "order": 118,
+  "featured": true,
+  "id": "decision-memo",
+  "name": "Decision memo agent",
+  "short": "Decision memo",
+  "year": "2026",
+  "summary": "Turns a messy spreadsheet and a question into a one-page recommendation, with the working behind every number.",
+  "points": [
+    ["Problem", "The hard part of a spreadsheet is knowing which mess matters and what to do next. AI can write that memo quickly, but it can also make up a number."],
+    ["Approach", "A script checks the file and does the arithmetic. The agent decides what matters, matches the measure to the choice and drafts the memo."],
+    ["Safeguard", "A figure typed by hand stops the build. So does an answer that hasn’t been worked out at least three other ways, or that hides one that disagrees."],
+    ["Limits", "It proves where a number came from, not that the right question was asked. Someone still has to read the memo. It reads one sheet at a time."]
+  ],
+  "stack": "Claude skill, Python, SQL, SQLite, Excel and CSV",
+  "context": "Personal project",
+  "links": [["Read the example memo", "decision-memo/"], ["Get the skill", "decision-memo/SKILL.md"]],
+  "chart": {
+    "title": "Wiring’s lead goes once you count what an inspection can fix",
+    "unit": "M",
+    "bars": [["Everything electrical", 49.0], ["House wiring only", 29.4], ["Stove-top fires", 29.0, 1]],
+    "note": "Estimated losses in Toronto house fires, 2011 to 2024, in millions of dollars. Stove-top fires also had 154 civilian casualties, against 26 for wiring."
+  }
+}
