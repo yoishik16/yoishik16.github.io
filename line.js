@@ -71,7 +71,7 @@
   const station = (i, [x, y]) => `<g class="station" data-i="${i}" transform="translate(${x} ${y}) scale(${S})">
     ${r(-104, -214, 14, 262, SHADE)}${r(104, -214, 14, 262, SHADE)}${r(-104, -214, 8, 262, BLUE)}${r(104, -214, 8, 262, BLUE)}
     ${r(-120, -238, 254, 46, BLUE, 4)}${r(-120, -200, 254, 8, SHADE)}
-    <text x="-104" y="-207" font-size="27" font-weight="800" fill="#fff">${stations[i].name}</text>
+    <text x="-104" y="-207" font-size="27" fill="#fff">${stations[i].name}</text>
     ${c(110, -217, 13, INK)}<circle class="lamp" cx="110" cy="-217" r="9"/>
     ${people[i]}${mess[i]}${tools[i]}</g>`;
 
