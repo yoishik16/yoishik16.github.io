@@ -1,0 +1,24 @@
+{
+  "order": 112,
+  "featured": true,
+  "id": "setback",
+  "name": "Setback",
+  "short": "Setback",
+  "year": "2026",
+  "summary": "Type a Toronto address, draw a deck, shed, garage, pool or garden suite on the real lot, and see which zoning rules it breaks, with the exact clause.",
+  "points": [
+    ["Problem", "Toronto’s zoning bylaw has general rules, zone rules and more than 3,000 special exceptions for low-rise lots. It’s hard to tell what applies to yours before you pay for drawings."],
+    ["Approach", "The browser loads the lot, house and zone from the City’s public map. Each rule is plain code with its clause number, so results change as you drag. No AI decides an answer."],
+    ["Safeguard", "When the map can’t settle a rule, the tool says so and tells you what to measure. It was compared with 23 cases from the City’s own published decisions and named the same clause and limit in each."],
+    ["Limits", "It covers low-rise residential zones only. It’s a first look, not a permit, and the lot lines aren’t a survey. Building code, trees and heritage are separate."]
+  ],
+  "chart": {
+    "title": "A small garden suite is hard to place on most lots",
+    "unit": "%",
+    "bars": [["Pool, 4 × 7 m", 72], ["Shed, 3 × 2.4 m", 71], ["Garage, 3.6 × 6 m", 53], ["Garden suite, 6 × 7 m", 40, 1]],
+    "note": "Share of 508 randomly picked Toronto house lots where the tool found a spot with no clear rule break, leaving what’s already there in place."
+  },
+  "stack": "JavaScript, SVG, ArcGIS REST, computational geometry, GitHub Actions",
+  "context": "Personal project, built with Claude Code",
+  "links": [["Try it on an address", "setback/"]]
+}

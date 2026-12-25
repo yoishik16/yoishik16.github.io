@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Setback: check a backyard project against Toronto’s zoning bylaw</title>
+<meta name="description" content="Draw a deck, shed, garage, pool or garden suite on your real Toronto lot and see which zoning rules it passes or breaks, with the exact clause.">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23fff' stroke='%2316241d' stroke-width='1.5' d='M2 1h12v14H2z'/%3E%3Cpath fill='%23f04e0f' d='M8 3h4v5H8z'/%3E%3C/svg%3E">
+</head>
+<body>
+<header>
+  <a class="name" href="./">Setback</a>
+  <form id="find" role="search">
+    <label for="q">Toronto address</label>
+    <div class="combo">
+      <input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="Number and street" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list">
+      <ul id="hits" role="listbox" hidden></ul>
+    </div>
+    <button>Open lot</button>
+  </form>
+</header>
+
+<main>
+  <p id="status" role="status"></p>
+
+  <div id="work" hidden>
+    <section id="sheet" aria-label="Lot plan">
+      <div id="plan"></div>
+      <dl id="block"></dl>
+    </section>
+    <div id="side">
+      <section id="intro">
+        <h1>Will the City let you build it there?</h1>
+        <p>Drag the orange deck around this made-up lot and watch the zoning rules change below. Then type a Toronto address to do it on your own lot.</p>
+        <p class="small">Lots, houses and zones come from the City of Toronto’s public map. The address you type goes to the City’s map server and nowhere else.</p>
+      </section>
+      <section aria-labelledby="h-what">
+        <h2 id="h-what">What are you building?</h2>
+        <div id="types" role="radiogroup" aria-labelledby="h-what"></div>
+        <div id="inputs"></div>
+        <div class="row"><button type="button" id="spot">Find a spot that works</button><button type="button" id="turn">Turn 90°</button></div>
+        <p id="moved" class="small" role="status"></p>
+        <details id="about-lot"><summary>About your lot</summary><div id="lotinputs"></div></details>
+      </section>
+      <section aria-labelledby="verdict">
+        <h2 id="verdict" aria-live="polite"></h2>
+        <p class="small">This is a first look, not a permit or a City decision. Map lines aren’t a survey, so get one before you build.</p>
+        <div id="checks"></div>
+      </section>
+      <section id="special"></section>
+      <section id="other"></section>
+      <div class="row last"><button type="button" id="share">Copy a link to this drawing</button><button type="button" id="print">Print</button></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>Rules: Zoning By-law 569-2013, City of Toronto’s office consolidation of <span id="version">July 31, 2024, with amendments to April 30, 2026</span>. By-law 1075-2026, passed in July 2026, isn’t in that text yet. It changes heat pumps and cladding, and none of the rules checked here.</p>
+  <p>Contains information licensed under the Open Government Licence – Toronto. Not made or endorsed by the City.</p>
+</footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

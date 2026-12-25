@@ -1,0 +1,576 @@
+{
+ "version": "July 31, 2024, including City-wide Amendments up to April 30, 2026",
+ "clauses": {
+  "10.5.30.40(1)": {
+   "title": "Lot Coverage Exclusion for Permitted Encroachments",
+   "text": [
+    "In the Residential Zone category, any part of a building or structure that is permitted to encroach into a required minimum building setback in Clause 10.5.40.60, is not included in the calculation of lot coverage."
+   ]
+  },
+  "10.5.30.40(2)": {
+   "title": "Parts of Platforms that are Not Permitted Encroachments",
+   "text": [
+    "In the Residential Zone category, any part of a platform without main walls, such as a deck, porch, balcony or similar structure that does not encroach into a required minimum building setback, and any roof, canopy, awning or similar structure above the platform, is not included in the calculation of lot coverage, if:",
+    "(A) it is attached to or less than 0.3 metres from a building; and",
+    "(B) the lot area covered by these structures is no more than 5% of the lot area [ By-law: PL130592 Mar_2018 ]"
+   ]
+  },
+  "10.5.40.50(2)": {
+   "title": "Platforms in Relation to Building Setbacks",
+   "text": [
+    "In the Residential Zone category, a platform without main walls, such as a deck, porch, balcony or similar structure, attached to or within 0.3 metres of a building, must comply with the required minimum building setbacks for the zone."
+   ]
+  },
+  "10.5.40.50(3)": {
+   "title": "Platforms at or Above the Second Storey of a Residential Building Other than an Apartment Building",
+   "text": [
+    "In the Residential Zone category, the level of the floor of a platform, such as a deck or balcony, located at or above the second storey of a residential building other than an apartment building, may be no higher than 0.2 metres above the level of the floor of the storey from which it gains access.",
+    "[ By-law: PL130592 Mar_2018 ]"
+   ]
+  },
+  "10.5.40.50(4)": {
+   "title": "Platforms at or Below the First Storey of a Residential Building other than an Apartment Building",
+   "text": [
+    "In the Residential Zone category, the level of the floor of a platform, such as a deck or balcony, permitted in accordance with (2) above and located at or below the first storey of a residential building other than an apartment building, may be no higher than 1.2 metres above the ground at any point below the platform, except where the platform is attached to or within 0.3 metres of:",
+    "(A) a front wall, the floor of the platform may be no higher than 1.2 metres above established grade:",
+    "(B) a side main wall, the floor of the platform may be no higher than the level of the floor from which it gains access; and",
+    "(C) a rear main wall, any part of the platform floor located 2.5 metres or less from the rear main wall may be no higher than the level of the floor from which it gains access [ By-law: PL130592 Mar_2018 ]"
+   ]
+  },
+  "10.5.40.60(1)": {
+   "title": "Platforms",
+   "text": [
+    "Despite regulation 10.5.40.50(2), in the Residential Zone category, a platform without main walls, such as a deck, porch, balcony or similar structure, attached to or less than 0.3 metres from a building, are subject to the following:",
+    "(A) in a front yard, a platform with a floor no higher than the first storey of the building above established grade:",
+    "(i) may encroach into the required front yard setback the lesser of 2.5 metres or 50% of the required front yard setback, if it is no closer to a side lot line than the required side yard setback; and",
+    "(ii) there may be enclosed space below this platform;",
+    "(B) in a front yard, a platform with a floor higher than the first storey of the building above established grade may encroach into the required front yard setback the lesser of 1.5 metres or 50% of the required front yard setback, if it is no closer to a side lot line than the required side yard setback;",
+    "(C) in a rear yard, a platform with a floor no higher than the first storey of the building above established grade may encroach into the required rear yard setback the lesser of 2.5 metres or 50% of the required rear yard setback, if it is no closer to a side lot line than the greater of:",
+    "(i) 0.3 metres; or",
+    "(ii) a distance equal to the vertical distance between the highest part of the floor of the platform and the average elevation of the ground at the side of the platform;",
+    "(D) in a rear yard, a platform with a floor higher than the first storey of the building above established grade may encroach into the required rear yard setback the lesser of 1.5 metres or 50% of the required rear yard setback, if it is no closer to a side lot line than the required side yard setback plus the vertical distance between the first floor of the building and the average elevation of the ground along the building's rear main wall;",
+    "(E) in a side yard, a platform with a floor no higher than the first storey of the building above established grade may encroach into the required minimum side yard setback a maximum of 1.5 metres, if it is no closer to the side lot line than 0.3 metres; and",
+    "(F) in a side yard a platform with a floor higher than the first storey of the building above established grade:",
+    "(i) may encroach into the required minimum side yard setback a maximum of 1.5 metres if the side yard abuts a street; and",
+    "(ii) may not encroach into a required minimum side yard setback if the side yard does not abut a street."
+   ]
+  },
+  "10.5.40.60(3)": {
+   "title": "Exterior Stairs, Access Ramp and Elevating Device",
+   "text": [
+    "In the Residential Zone category, exterior stairs, pedestrian access ramp and elevating device providing access to a building or structure may encroach into a required minimum building setback as follows:",
+    "(A) exterior stairs, if the stairs are:",
+    "(i) no longer than 1.5 horizontal units for each 1.0 vertical unit above the ground at the point where the stairs meet the building or structure;",
+    "(ii) no wider than 2.0 metres; and",
+    "(iii) no closer to a lot line than 0.6 metres;",
+    "(B) an uncovered ramp, if the ramp is:",
+    "(i) no longer than 15 horizontal units for each 1.0 vertical unit above-ground at the point where the ramp meets the building or structure;",
+    "(ii) no wider than 1.5 metres for each sloped ramp segment; and",
+    "(iii) no closer to a lot line than 0.6 metres; and",
+    "(C) an elevating device, if the elevating device:",
+    "(i) elevates no higher than the first floor of the building;",
+    "(ii) has a maximum area of 3.0 square metres; and",
+    "(iii) is no closer to a lot line than 0.6 metres."
+   ]
+  },
+  "10.5.40.71(4)": {
+   "title": "Additions to the Rear or Side of Lawfully Existing Buildings on Specified Lots",
+   "text": [
+    "Despite regulation 10.5.40.71(2), the required minimum building setback from a side lot line for any addition or extension to the rear or the side of a lawfully existing building or structure referred to in regulation 10.5.40.71(1), on a lot with a lot frontage of:",
+    "(A) less than 9.0 metres, is the minimum side yard setback permitted by regulation 10.5.40.71(1); or",
+    "(B) 9.0 metres to 12.2 metres, is the greater of:",
+    "(i) 50% of the required minimum side yard setback; or",
+    "(ii) the minimum side yard setback permitted by regulation 10.5.40.71(1)."
+   ]
+  },
+  "10.5.50.10(3)": {
+   "title": "Rear Yard Soft Landscaping for Residential Buildings Other Than an Apartment Building",
+   "text": [
+    "In the Residential Zone category, a lot with a residential building, other than an apartment building, must have:",
+    "(A) a minimum of 50% of the rear yard for soft landscaping, if the lot frontage is greater than 6.0 metres; and",
+    "(B) a minimum of 25% of the rear yard for soft landscaping, if the lot frontage is 6.0 metres or less."
+   ]
+  },
+  "10.5.50.10(6)": {
+   "title": "Landscaping Exclusion for Permitted Encroachments and Public Utility Equipment",
+   "text": [
+    "(A) In the Residential Zone category, the calculation of landscaping or soft landscaping in regulations 10.5.50.10(1), (2), (3) and (4) excludes:",
+    "(i) the area of the required minimum building setback covered by any part of a building or structure which is permitted to encroach into a required minimum building setback by Clause 10.5.40.60; and",
+    "(ii) the area covered by public utility equipment essential for the functional operation of the building, such as an electrical transformer and associated pads, or other equipment necessary to connect to public utility services. [ By-law: 648-2025 ]"
+   ]
+  },
+  "10.5.50.10(7)": {
+   "title": "Swimming Pools or Similar Ancillary Structures Containing Water Deemed to be Soft Landscaping for Specified Regulations",
+   "text": [
+    "In the Residential Zone category, for the calculation of soft landscaping required by regulation 10.5.50.10(3) and (4), the area of soft landscaping includes the water surface area of outdoor swimming pools or other ancillary structures used to hold water, such as fountains or artificial ponds."
+   ]
+  },
+  "10.5.60.1(2)": {
+   "title": "Living Accommodation in Ancillary Buildings",
+   "text": [
+    "An ancillary building in the Residential Zone category may not be used for living accommodation."
+   ]
+  },
+  "10.5.60.1(3)": {
+   "title": "Food or Sanitary Facilities in Ancillary Buildings",
+   "text": [
+    "An ancillary building in the Residential Zone category may have:",
+    "(A) food preparation facilities and sanitary facilities if the ancillary building is for indoor amenity space required by this By-law; or",
+    "(B) either food preparation facilities or sanitary facilities, but not both, if the ancillary building is used for any purpose other than an indoor amenity space required by this By-law."
+   ]
+  },
+  "10.5.60.1(4)": {
+   "title": "Ancillary Building or Structure Construction Timing",
+   "text": [
+    "In the Residential Zone category, no above-ground part of an ancillary building or structure may be erected prior to the erection of the main walls and completion of the roof of a residential building on the same lot."
+   ]
+  },
+  "10.5.60.10(1)": {
+   "title": "Ancillary Buildings or Structures Not Permitted in Front Yard",
+   "text": [
+    "An ancillary building or structure in the Residential Zone category may not be located in a front yard."
+   ]
+  },
+  "10.5.60.20(2)": {
+   "title": "Ancillary Buildings or Structures - Rear Yard Setback",
+   "text": [
+    "Subject to regulation 10.5.60.20(5), in the Residential Zone category:",
+    "(A) if an ancillary building or structure is on a through lot, and a residential building on an adjacent lot fronts on the street that abuts the rear lot line of the through lot, the required minimum rear yard setback for the ancillary building or structure is equal to the required minimum front yard setback for the residential building on the adjacent lot;",
+    "(B) if an ancillary building or structure is on a lot with a lot depth greater than 45 metres, and its height is greater than 2.5 metres or its floor area is greater than 10 square metres, the required minimum rear yard setback for the ancillary building or structure is equal to half the height of the ancillary building or structure; and",
+    "(C) in cases other than those set out in (A) or (B) above, the required minimum rear yard setback for ancillary buildings or structures is 0.3 metres."
+   ]
+  },
+  "10.5.60.20(3)": {
+   "title": "Ancillary Buildings or Structures - Side Yard Setback",
+   "text": [
+    "Subject to regulations 10.5.60.20(6) and (7), in the Residential Zone category, the required minimum side yard setback for an ancillary building or structure:",
+    "(A) in a side yard, is the required minimum side yard setback for the residential building on the lot;",
+    "(B) in a rear yard and less than 1.8 metres from the residential building on the lot, is the same as the required minimum side yard setback for the residential building; and",
+    "(C) in a rear yard and 1.8 metres or more from the residential building on the lot, is as follows:",
+    "(i) if it is on a corner lot, and a residential building on an adjacent lot fronts on the street that abuts the side lot line of the corner lot, the ancillary building or structure must be set back from the side lot line that abuts the street a distance equal to the required minimum front yard setback for the residential building on the adjacent lot;",
+    "(ii) if it is on a lot with a required minimum lot frontage of 21.0 metres or more, and its height is greater than 2.5 metres or its floor area, is greater than 10 square metres, the required minimum side yard setback is equal to half the height of the ancillary building or structure; and",
+    "(iii) in cases other than those set out in (i) and (ii) above, the required minimum side yard setback is 0.3 metres."
+   ]
+  },
+  "10.5.60.20(4)": {
+   "title": "Ancillary Building or Structure - Setback from a Lane",
+   "text": [
+    "Despite regulations 10.5.60.20(2), (3) and (5) to (11), an ancillary building or structure in the Residential Zone category may be no closer than 2.5 metres from the original centreline of a lane."
+   ]
+  },
+  "10.5.60.20(5)": {
+   "title": "Detached Private Garages - Rear Yard Setback",
+   "text": [
+    "In the Residential Zone category, the required minimum rear yard setback for an ancillary building or structure containing a parking space must comply with regulation 10.5.60.20(2), except:",
+    "(A) if the rear lot line abuts a lane and vehicle access to the parking space in the ancillary building is from the lane, the required minimum rear yard setback is 1.0 metres, subject to regulation 10.5.60.20(4); and",
+    "(B) if it is on a through lot, and vehicle access is from the street abutting the rear lot line, the required minimum rear yard setback is the greater of:",
+    "(i) the required minimum front yard setback for a residential building on the adjacent lot that fronts on the same street that the rear lot line abuts; or",
+    "(ii) 6.0 metres."
+   ]
+  },
+  "10.5.60.20(6)": {
+   "title": "Detached Private Garages - Side Yard Setback",
+   "text": [
+    "In the Residential Zone category, the required minimum side yard setback for an ancillary building or structure containing a parking space must comply with regulation 10.5.60.20(3), except:",
+    "(A) if a side lot line abuts a lane, and vehicle access to the parking space is from the lane, the required minimum building setback from that side lot line is 1.0 metres, subject to regulation 10.5.60.20(4); and",
+    "(B) if it is on a corner lot, and vehicle access is from the street abutting the side lot line, the required minimum side yard setback is 6.0 metres."
+   ]
+  },
+  "10.5.60.20(8)": {
+   "title": "Swimming Pools or Similar Ancillary Structures Containing Water - Rear Yard Setback",
+   "text": [
+    "Despite regulation 10.5.60.20(2), in the Residential Zone category, the required minimum rear yard setback for an outdoor swimming pool or other ancillary structure used to hold water, such as a fountain or artificial pond, is as follows:",
+    "(A) on a lot with a residential building other than an apartment building:",
+    "(i) 25.0 metres, if it is a through lot and if an adjacent lot fronts on the street abutting the rear lot line of the through lot;",
+    "(ii) 3.0 metres, if it is a corner lot and if an adjacent lot fronts on the street abutting the side lot line of the corner lot;",
+    "(iii) 1.2 metres in all other cases; and",
+    "(iv) no minimum rear yard setback is required if the water surface area is 1.0 square metres or less; and",
+    "(B) on a lot with an apartment building:",
+    "(i) 7.5 metres, if it is a through lot;",
+    "(ii) 4.5 metres in all other cases; and",
+    "(iii) no minimum rear yard setback is required if the water surface area is 3.0 square metres or less."
+   ]
+  },
+  "10.5.60.20(9)": {
+   "title": "Swimming Pools or Similar Ancillary Structures Containing Water - Side Yard Setback",
+   "text": [
+    "Despite regulation 10.5.60.20(3), in the Residential Zone category, the required minimum side yard setback for an outdoor swimming pool or other ancillary structure used to hold water, such as a fountain or artificial pond, is as follows:",
+    "(A) on a lot with a residential building other than an apartment building:",
+    "(i) the greater of 1.2 metres or the side yard setback required by regulation 10.5.60.20(3);",
+    "(ii) if it is a corner lot, the required minimum side yard setback for the residential building, plus 1.5 metres, from the side lot line abutting a street; and",
+    "(iii) no minimum side yard setback is required if the water surface area is 1.0 square metres or less; and",
+    "(B) on a lot with an apartment building:",
+    "(i) 4.5 metres;",
+    "(ii) if it is a corner lot, 7.5 metres from the side lot line abutting a street; and",
+    "(iii) no minimum side yard setback is required if the water surface area is 3.0 square metres or less."
+   ]
+  },
+  "10.5.60.20(11)": {
+   "title": "Open Platforms - Rear Yard Setbacks and Side Yard Setbacks",
+   "text": [
+    "Despite regulation 10.5.60.20(2) and (3), in the Residential Zone category, the required minimum rear yard setback and side yard setback for a platform, such as a deck or similar structure, with a minimum of 50% of the total area of its exterior sides above the platform's floor open to the outside, and that is located no closer to the residential building on the lot than 0.3 metres, is the greater of:",
+    "(A) 0.3 metres; or",
+    "(B) a distance equal to the highest vertical distance between any part of the floor of the platform and the ground below it."
+   ]
+  },
+  "10.5.60.30(1)": {
+   "title": "Minimum Separation Between Residential Buildings and Ancillary Buildings or Structures of a Certain Size",
+   "text": [
+    "In the Residential Zone category, an ancillary building or structure with a height greater than 2.5 metres, or a gross floor area greater than 10 square metres, must be at least 1.8 metres from a residential building on the same lot."
+   ]
+  },
+  "10.5.60.40(1)": {
+   "title": "Determining the Height of Ancillary Buildings or Structures",
+   "text": [
+    "In the Residential Zone category, the height of an ancillary building or structure is the distance between average grade and the elevation of the highest point of the ancillary building or structure."
+   ]
+  },
+  "10.5.60.40(2)": {
+   "title": "Maximum Height of Ancillary Buildings or Structures",
+   "text": [
+    "The permitted maximum height of an ancillary building or structure in the Residential Zone category is:",
+    "(A) 2.5 metres, if the ancillary building or structure is located less than 1.8 metres from the residential building on the lot; and",
+    "(B) 4.0 metres in all other cases."
+   ]
+  },
+  "10.5.60.40(3)": {
+   "title": "Maximum Storeys for Ancillary Buildings or Structures",
+   "text": [
+    "An ancillary building or structure in the Residential Zone category may not have more than one storey."
+   ]
+  },
+  "10.5.60.40(4)": {
+   "title": "Entrances to Ancillary Buildings or Structures",
+   "text": [
+    "The permitted maximum height of the top of an entrance into an ancillary building or structure in the Residential Zone category is 2.5 metres above the average elevation of the ground along the entrance to the ancillary building or structure."
+   ]
+  },
+  "10.5.60.40(5)": {
+   "title": "Height Restrictions for Platforms",
+   "text": [
+    "In the Residential Zone category, a platform, such as a deck or similar structure, other than a green roof, may not be:",
+    "(A) located on top of any ancillary building; and",
+    "(B) attached to an ancillary building or structure containing a parking space, if the platform is more than 1.2 metres above the ground at any point below the platform."
+   ]
+  },
+  "10.5.60.50(2)": {
+   "title": "Maximum Floor Area of Ancillary Buildings or Structures",
+   "text": [
+    "The total floor area of all ancillary buildings or structures on a lot in the Residential Zone category, other than an outdoor swimming pool or other structure used to hold water, must not be greater than:",
+    "(A) 60.0 square metres for a lot with a lot frontage of 12.0 metres or more; and",
+    "(B) 40.0 square metres in all other cases."
+   ]
+  },
+  "10.5.60.50(3)": {
+   "title": "Maximum Floor Area of an Ancillary Building or Structure Close to a Residential Building on the Same Lot",
+   "text": [
+    "In the Residential Zone category, the permitted maximum floor area of an ancillary building or structure located less than 1.8 metres from a residential building on the lot is 10.0 square metres."
+   ]
+  },
+  "10.5.60.60(1)": {
+   "title": "Roof Projections for Ancillary Buildings",
+   "text": [
+    "In the Residential Zone category, the eaves of a roof on an ancillary building may encroach into the required minimum building setback in Clause 10.5.60.20 a maximum of 0.3 metres, if the eaves are no closer to a lot line than 0.15 metres."
+   ]
+  },
+  "10.5.60.70(1)": {
+   "title": "Lot Coverage Requirement for Ancillary Buildings and Structures",
+   "text": [
+    "An ancillary building or structure on a lot in the Residential Zone category, other than the water surface area of an outdoor swimming pool or other ancillary structure used to hold water, such as fountains or artificial ponds:",
+    "(A) is included in the overall calculation of lot coverage; and",
+    "(B) the area of the lot covered by all ancillary buildings and structures may not exceed 10 percent of the lot area; and [ By-law: 848-2025 ]",
+    "(C) the permitted maximum lot coverage for ancillary buildings or structures in regulation (B) above does not apply to a lot with a detached houseplex, semi-detached houseplex or a residential building with a secondary suite if:",
+    "(i) the overall lot coverage of all buildings and structures on the lot does not exceed 45 percent of the lot area. [ By-law: 848-2025 ]"
+   ]
+  },
+  "10.5.60.70(2)": {
+   "title": "Lot Coverage Requirement for Swimming Pools or Similar Ancillary Structures Containing Water",
+   "text": [
+    "In the Residential Zone category, the water surface area of an outdoor swimming pool or other structure used to hold water, such as fountains or artificial ponds:",
+    "(A) is not included in the calculation of lot coverage; and",
+    "(B) the water surface area may not exceed 15% of the lot area."
+   ]
+  },
+  "10.10.60.20(1)": {
+   "title": "Rear Yard Setbacks and Side Yard Setbacks for Detached Private Garages",
+   "text": [
+    "Despite regulation10.5.60.20(2), (3), (5) and (6), in the R zone, the required minimum rear yard setback and side yard setback for an ancillary building or structure containing a parking space is:",
+    "(A) 1.0 metres from a rear lot line or side lot line abutting a street or lane, subject to regulation 10.5.60.20(4); and",
+    "(B) no minimum building setback is required from a rear lot line or side lot line that does not abut a street or lane."
+   ]
+  },
+  "10.10.60.70(1)": {
+   "title": "Lot Coverage Requirement for Ancillary Buildings and Structures",
+   "text": [
+    "Despite regulation 10.5.60.70(1), in the R zone, the area of the lot covered by ancillary buildings and structures may not exceed 5% of the lot area, except for the following:",
+    "(A) the water surface area of an outdoor swimming pool or other ancillary structure used to hold water, if they comply with regulation 10.5.60.70(2); and",
+    "(B) ancillary buildings or structures containing parking spaces, to a maximum of one parking space per dwelling unit on the lot; and [ By-law: 848-2025 ]",
+    "(C) the permitted maximum lot coverage for ancillary buildings or structures does not apply to a lot with a detached houseplex, semi-detached houseplex a residential building with a secondary suite if:",
+    "(i) the overall lot coverage of all buildings and structures on the lot does not exceed 45 percent of the lot area. [ By-law: 848-2025 ]"
+   ]
+  },
+  "10.10.40.70(2)": {
+   "title": "Minimum Rear Yard Setback",
+   "text": [
+    "The required minimum rear yard setback in the R zone is 7.5 metres."
+   ]
+  },
+  "10.10.40.70(3)": {
+   "title": "Minimum Side Yard Setback",
+   "text": [
+    "In the R zone, the required minimum side yard setback is:",
+    "(A) 0.9 metres, for:",
+    "(i) a detached house;",
+    "(ii) a semi-detached house;",
+    "(iii) a detached houseplex; [ By-law: 648-2025 ]",
+    "(iv) a semi-detached houseplex; and [ By-law: 648-2025 ]",
+    "(v) (Deleted by By-law 648-2025) [ By-law: 648-2025 ]",
+    "(vi) a townhouse if all the dwelling units front directly on a street; and",
+    "(vii) an apartment building with a height of 13.0 metres or less;",
+    "(B) 7.5 metres, for:",
+    "(i) a townhouse if a dwelling unit does not front directly on a street;",
+    "(ii) an apartment building with a height of more than 13.0 metres; and",
+    "(iii) a non-residential building. [ By-law: 1313-2023 ]"
+   ]
+  },
+  "10.20.40.70(2)": {
+   "title": "Minimum Rear Yard Setback",
+   "text": [
+    "The required minimum rear yard setback in the RD zone is the greater of:",
+    "(A) 7.5 metres; or",
+    "(B) 25% of the lot depth."
+   ]
+  },
+  "10.20.40.70(3)": {
+   "title": "Minimum Side Yard Setback",
+   "text": [
+    "The required minimum side yard setback in the RD zone is:",
+    "(A) 0.6 metres if the required minimum lot frontage is less than 6.0 metres;",
+    "(B) 0.9 metres if the required minimum lot frontage is 6.0 metres to less than 12.0 metres;",
+    "(C) 1.2 metres if the required minimum lot frontage is 12.0 metres to less than 15.0 metres;",
+    "(D) 1.5 metres if the required minimum lot frontage is 15.0 metres to less than 18.0 metres;",
+    "(E) 1.8 metres if the required minimum lot frontage is 18.0 metres to less than 24.0 metres;",
+    "(F) 2.4 metres if the required minimum lot frontage is 24.0 metres to less than 30.0 metres; and",
+    "(G) 3.0 metres if the required minimum lot frontage is 30.0 metres or greater."
+   ]
+  },
+  "10.20.40.70(5)": {
+   "title": "Larger Minimum Side Yard Beyond Specified Depth if Required Lot Frontage is Over 18.0 Metres",
+   "text": [
+    "Despite regulation 10.20.40.70(3), for a lot in the RD zone with a required minimum lot frontage greater than 18.0 metres, the required minimum side yard setback is 7.5 metres for any portion of a building that is farther from the front lot line than the lesser of:",
+    "(A) 17.0 metres from the front main wall of the building; or",
+    "(B) 19.0 metres from the required front yard setback."
+   ]
+  },
+  "10.20.40.70(6)": {
+   "title": "Minimum Side Yard Abutting a Street for Specified Corner Lots",
+   "text": [
+    "Despite regulation 10.20.40.70(3) and (4), for a corner lot in the RD zone, the required minimum side yard setback from a side lot line abutting a street is 3.0 metres, if:",
+    "(A) the required minimum lot frontage for the corner lot is 12.0 metres or more; and",
+    "(B) there is an adjacent lot fronting on the street abutting the side lot line of the corner lot."
+   ]
+  },
+  "10.40.40.70(2)": {
+   "title": "Minimum Rear Yard Setback",
+   "text": [
+    "The required minimum rear yard setback in the RS zone is the greater of:",
+    "(A) 7.5 metres; or",
+    "(B) 25% of the lot depth."
+   ]
+  },
+  "10.40.40.70(3)": {
+   "title": "Minimum Side Yard Setback",
+   "text": [
+    "The required minimum side yard setback in the RS zone is:",
+    "(A) 0.6 metres, if the required minimum lot frontage for a permitted residential building is less than 6.0 metres;",
+    "(B) 0.9 metres, if the required minimum lot frontage for a permitted residential building is 6.0 metres to less than 12.0 metres;",
+    "(C) 1.2 metres, if the required minimum lot frontage for a permitted residential building is 12.0 metres to less than 15.0 metres;",
+    "(D) 1.5 metres, if the required minimum lot frontage for a permitted residential building is 15.0 metres or more; and",
+    "(E) 1.8 metres, for a non-residential building. [ By-law: 474-2023 ]"
+   ]
+  },
+  "10.60.40.70(2)": {
+   "title": "Minimum Rear Yard Setback",
+   "text": [
+    "The required minimum rear yard setback in the RT zone is 7.5 metres."
+   ]
+  },
+  "10.60.40.70(3)": {
+   "title": "Minimum Side Yard Setback",
+   "text": [
+    "In the RT zone:",
+    "(A) the required minimum side yard setback is 7.5 metres; and",
+    "(B) despite (A) above, the required minimum side yard setback is 0.9 metres for:",
+    "(i) a detached house;",
+    "(ii) a semi-detached house;",
+    "(iii) a detached houseplex; [ By-law: 648-2025 ]",
+    "(iv) a semi-detached houseplex; and [ By-law: 648-2025 ]",
+    "(v) (Deleted by By-law 648-2025) [ By-law: 648-2025 ]",
+    "(vi) a townhouse, if all the dwelling units front directly on a street. [ By-law: 474-2023 ]"
+   ]
+  },
+  "10.80.40.70(2)": {
+   "title": "Minimum Rear Yard Setback",
+   "text": [
+    "The required minimum rear yard setback in the RM zone is the greater of:",
+    "(A) 7.5 metres; or",
+    "(B) 25% of the lot depth."
+   ]
+  },
+  "10.80.40.70(3)": {
+   "title": "Minimum Side Yard Setback",
+   "text": [
+    "The required minimum side yard setback in the RM zone is:",
+    "(A) 1.2 metres for a detached house or detached houseplex; [ By-law: 648-2025 ]",
+    "(B) 1.5 metres for a semi-detached house or semi-detached houseplex; and [ By-law: 648-2025 ]",
+    "(C) 2.4 metres for an apartment building, or a non-residential building. [ By-law: 474-2023 ]"
+   ]
+  },
+  "10.20.30.40(1)": {
+   "title": "Maximum Lot Coverage",
+   "text": [
+    "(A) if a lot in is in an area with a numerical value on the Lot Coverage Overlay Map, that numerical value is the permitted maximum lot coverage, as a percentage of the lot area;",
+    "(B) if a lot is not in an area with a numerical value on the Lot Coverage Overlay Map, no lot coverage applies; [ By-law: 848-2025 ]",
+    "(C) despite (A) and (B) above, if a lot abuts a major street, the permitted maximum lot coverage for a townhouse or apartment building is 50 percent of the lot area; and [ By-law: 1062-2025(OLT); 608-2024 ] [ By-law: 848-2025 ]",
+    "(D) Despite (A) above, if the numerical value on the Lot Coverage Overlay Map is less than 45 percent and the lot contains a detached houseplex or a residential building with a secondary suite, the maximum lot coverage for all buildings and structures on the lot is 45 percent;"
+   ]
+  },
+  "10.40.30.40(1)": {
+   "title": "Maximum Lot Coverage",
+   "text": [
+    "In the RS zone:",
+    "(A) if a lot is in an area with a numerical value on the Lot Coverage Overlay Map, that numerical value is the permitted maximum lot coverage, as a percentage of the lot area;",
+    "(B) if a lot is not in an area with a numerical value on the Lot Coverage Overlay Map, no lot coverage applies; [ By-law: 848-2025 ]",
+    "(C) Despite (A) and (B) above, if a lot abuts a major street the permitted maximum lot coverage for a townhouse or apartment building is 50 percent of the lot area; and [ By-law: 1062-2025(OLT); 608-2024 ] [ By-law: 848-2025 ]",
+    "(D) Despite (A) above, if the numerical value on the Lot Coverage Overlay Map is less than 45 percent and the lot contains a detached houseplex, semi-detached houseplex or a residential building with a secondary suite, the maximum lot coverage for all buildings and structures on the lot is 45 percent;"
+   ]
+  },
+  "10.60.30.40(1)": {
+   "title": "Maximum Lot Coverage",
+   "text": [
+    "In the RT zone:",
+    "(A) if a lot is in an area with a numerical value on the Lot Coverage Overlay Map, that numerical value is the permitted maximum lot coverage, as a percentage of the lot area;",
+    "(B) if a lot is not in an area with a numerical value on the Lot Coverage Overlay Map, no lot coverage applies; [ By-law: 848-2025 ]",
+    "(C) Despite (A) and (B) above, if a lot abuts a major street, the permitted maximum lot coverage for a townhouse or apartment building is 50 percent of the lot area; and [ By-law: 1062-2025(OLT); 608-2024 ] [ By-law: 848-2025 ]",
+    "(D) Despite (A) above, if the numerical value on the Lot Coverage Overlay Map is less than 45 percent and the lot contains detached houseplex, semi-detached houseplex or a residential building with a secondary suite, the maximum lot coverage for all buildings and structures on the lot is 45 percent;"
+   ]
+  },
+  "10.80.30.40(1)": {
+   "title": "Maximum Lot Coverage",
+   "text": [
+    "In the RM zone:",
+    "(A) if a lot is in an area with a numerical value on the Lot Coverage Overlay Map, that numerical value is the permitted maximum lot coverage, as a percentage of the lot area;",
+    "(B) if a lot is not in an area with a numerical value on the Lot Coverage Overlay Map, no lot coverage applies; [ By-law: 848-2025 ]",
+    "(C) despite (A) above, if a lot abuts a major street, the permitted maximum lot coverage for a townhouse or apartment building is 50 percent of the lot area; and [ By-law: 1062-2025(OLT); 608-2024 ] [ By-law: 848-2025 ]",
+    "(D) Despite (A) above, if the numerical value on the Lot Coverage Overlay Map is less than 45 percent and the lot contains a detached houseplex, semi-detached houseplex or a residential building with a secondary suite, the maximum lot coverage for all buildings and structures on the lot is 45 percent; [ By-law: 1062-2025(OLT); 608-2024; 848-2025 ]"
+   ]
+  },
+  "150.7.20.1(2)": {
+   "title": "Garden Suite - Use Restriction",
+   "text": [
+    "A maximum of one ancillary building containing either a garden suite or a laneway suite is permitted on a lot. A lot may not contain both a garden suite and a laneway suite. [ By-law: 101-2022 ]"
+   ]
+  },
+  "150.7.50.10(1)": {
+   "title": "Landscaping Requirements for a Garden Suite",
+   "text": [
+    "Despite regulation 10.5.50.10(3), for a lot with a residential building and an ancillary building containing a garden suite:",
+    "(A) with a lot frontage of greater than 6.0 metres, a minimum of 50 percent of the area:",
+    "(i) between all rear main walls of the residential building on the lot and the rear lot line, and",
+    "(ii) extending parallel to the rear lot line across the full width of the lot from the point where the rear main wall of the residential building meets the residential building's side main walls closest to the respective side lot lines, must be for soft landscaping;",
+    "(B) with a lot frontage of 6.0 metres or less, a minimum of 25 percent of the area:",
+    "(i) between all rear main walls of the residential building on the lot and the rear lot line, and",
+    "(ii) extending parallel to the rear lot line across the full width of the lot from the point where the rear main wall of the residential building meets the residential building's side main walls closest to the respective side lot lines, must be for soft landscaping. [ By-law: 101-2022 ]"
+   ]
+  },
+  "150.7.60.20(2)": {
+   "title": "Garden Suite – Rear Yard Setback",
+   "text": [
+    "Despite regulations 10.5.60.20(2) and (5), and regulation 10.10.60.20(1), the required minimum rear yard setback for an ancillary building containing a garden suite is:",
+    "(A) if on a lot with a lot depth greater than 45.0 metres, equal to the greater of 1.5 metres or half the height of the ancillary building containing a",
+    "garden suite;",
+    "(B) in all other cases, 1.5 metres; and",
+    "(C) if the rear lot line abuts a lot in the Residential Zone category and the ancillary building containing a garden suite has openings such as windows in the rear main wall located above 4.0 metres above average grade, the required minimum rear yard setback in (B) above shall be increased by 1.5 metres. [ By-law: 849-2025 ]"
+   ]
+  },
+  "150.7.60.20(3)": {
+   "title": "Garden Suite on Through Lot - Rear Yard Setback",
+   "text": [
+    "The required minimum rear yard setback for an ancillary building containing a garden suite must comply with regulation 150.7.60.20(2), except:",
+    "(A) if it is on a through lot, and a residential building on an adjacent lot fronts on the street that abuts the rear lot line of the through lot, the required minimum rear yard setback for the ancillary building containing a garden suite is equal to the required minimum front yard setback for the residential building on the adjacent lot; and",
+    "(B) In all other cases, 1.5 metres; [ By-law: 101-2022 ]"
+   ]
+  },
+  "150.7.60.20(5)": {
+   "title": "Garden Suite - Side Yard Setback",
+   "text": [
+    "Despite regulations 10.5.60.20(3) and (6) and 10.10.60.20(1), the required minimum side yard setback for an ancillary building containing a garden suite is:",
+    "(A) if the side lot line does not abut a street, and there are openings such as doors or windows in the side main wall of the ancillary building, the greater of 1.5 metres or the amount that is 10 percent of the lot frontage, to a maximum of 3.0 metres; and [ By-law: 849-2025 ]",
+    "(B) in all other cases, the greater of 0.6 metres or the amount that is 10 percent of the lot frontage, to a maximum",
+    "of 3.0 metres. [ By-law: 101-2022 ] [ By-law: 101-2022; 420-2023 ]"
+   ]
+  },
+  "150.7.60.20(6)": {
+   "title": "Garden Suite on Corner Lot - Side Yard Setback",
+   "text": [
+    "Despite regulation 10.5.60.20(3)(C)(i), the required minimum side yard setback for an ancillary building containing a garden suite must comply with regulation 150.7.60.20(5), except:",
+    "(A) if it is on a corner lot, and a residential building on an adjacent lot fronts on the street that abuts the side lot line of the corner lot, the required minimum side yard setback for the ancillary building containing a garden suite is the average of the front yard setback of the residential building on the adjacent lot and the minimum required side yard setback of the principal residential building on the lot, but in no cases should be less than 1.5 metres;",
+    "(B) if it is on a corner lot and the ancillary building containing a garden suite contains a parking space and vehicle access from the street abutting the side lot line, the required minimum side yard setback is the greater of 6.0 metres or the minimum required side yard setback required in (A) above; and",
+    "(C) in all other cases, the required minimum side yard setback is the greater of the required minimum side yard setback for the residential building on the lot or 1.5 metres. [ By-law: 849-2025 ]"
+   ]
+  },
+  "150.7.60.30(1)": {
+   "title": "Minimum Separation between a Residential Building",
+   "text": [
+    "Despite regulation 10.5.60.30(1), the main wall of an ancillary building containing a garden suite must be:",
+    "(A) no less than 4.0 metres from the main wall of the residential building on the same lot if the height of the ancillary building is no greater than 4.0 metres;",
+    "(B) no less than 7.5 metres from the main wall of the residential building on the same lot if the height of the ancillary building is greater than 4.0 metres; and",
+    "(C) despite regulation 150.7.60.30(1)(B), if an ancillary building containing a garden suite has a height greater than 4.0 metres and is on a lot in the area bounded by Coxwell Avenue, Coxwell Boulevard and Massey Creek to the west, the Don River and Sunrise Avenue to the north, Victoria Park Avenue and Nursewood Park to the east, and Lake Ontario to the south, the ancillary building containing a garden suite must be no less than 5.0 metres from a residential building on the same lot. [ By-law: 849-2025 ]"
+   ]
+  },
+  "150.7.60.40(1)": {
+   "title": "Maximum Height of a Garden Suite",
+   "text": [
+    "Despite regulation 10.5.60.40(2)(B), the permitted maximum height of an ancillary building containing a garden suite is:",
+    "(A) if the ancillary building containing a garden suite is located less than 7.5 metres from the residential building on the lot, 4.0 metres; and",
+    "(B) if the ancillary building containing a garden suite is located 7.5 metres or more from the residential building on the lot, 6.3 metres. [ By-law: 849-2025 ]"
+   ]
+  },
+  "150.7.60.40(2)": {
+   "title": "Maximum Storeys for Garden Suites",
+   "text": [
+    "Despite regulation 10.5.60.40(3), an ancillary building containing a garden suite may have a maximum of two storeys, subject to (1) above. [ By-law: 101-2022 ]"
+   ]
+  },
+  "150.7.60.50(2)": {
+   "title": "Garden Suite – Gross Floor Area",
+   "text": [
+    "The gross floor area of an ancillary building containing a garden suite must be less than the gross floor area of the residential building on a lot. [ By-law: 849-2025 ]"
+   ]
+  },
+  "150.7.60.50(4)": {
+   "title": "Garden Suite – Maximum Gross Floor Area",
+   "text": [
+    "In addition to the requirements of regulation 150.7.60.50(2), an ancillary building containing a garden suite is subject to the following:",
+    "(A) the maximum gross floor area for an ancillary building containing a garden suite is 120 square metres; and",
+    "(B) despite (A) above, the maximum gross floor area for an ancillary building containing a garden suite that is one storey is 60 square metres. [ By-law: 849-2025 ]"
+   ]
+  },
+  "150.7.60.70(1)": {
+   "title": "Lot Coverage Requirement for a Lot with a Garden Suite",
+   "text": [
+    "Despite Regulations 10.5.60.70(1), 10.10.60.70(1), 10.20.30.40(1)(A), 10.40.30.40(1)(A), 10.60.30.40(1)(A) and 10.80.30.40(1)(A) if a lot has a residential building, other than an apartment building, and an ancillary building containing a garden suite:",
+    "(A) the area of the lot covered by all buildings and structures must not exceed 45 percent; or",
+    "(B) the ancillary building containing a garden suite is not included in the overall calculation of lot coverage, and the area of the lot covered by all ancillary buildings combined, including the ancillary building containing a garden suite, may not exceed 20 percent of the lot area; and",
+    "(i) if a lot is in an area with a numerical value on the Lot Coverage Overlay Map, that numerical value is the permitted maximum lot coverage for the residential building as a percentage of the lot area; or",
+    "(ii) if a lot is not in an area with a numerical value on the Lot Coverage Overlay Map, no lot coverage applies to the residential building on the lot. [ By-law: 849-2025 ]"
+   ]
+  },
+  "150.7.80.1(2)": {
+   "title": "Bicycle Parking Space Requirement for a Garden Suite",
+   "text": [
+    "An ancillary building containing a garden suite must provide a minimum of two bicycle parking spaces within the garden suite or within any required separation distance or the required building setbacks for an ancillary building containing a garden suite. [ By-law: 101-2022 ]"
+   ]
+  }
+ }
+}
