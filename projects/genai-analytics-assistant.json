@@ -1,0 +1,23 @@
+{
+  "order": 105,
+  "featured": true,
+  "id": "analytics-assistant",
+  "name": "GenAI Analytics Assistant",
+  "year": "2026",
+  "summary": "Ask an operations question in plain English and get a chart, a summary and the SQL behind it, checked for the mistakes that return a believable but wrong number.",
+  "points": [
+    ["Problem", "Tools that turn English into SQL let anyone query a database. When the query is wrong, a person who doesn’t read SQL has no way to tell."],
+    ["Approach", "Claude writes the query. Code then checks it against what is known about the data: inconsistent spellings, mixed units, repeated weekly counts, undocumented codes and joins that count rows twice."],
+    ["Safeguard", "A stopped query goes back with the reason. After three failed drafts, the reader gets no number instead of a wrong one."],
+    ["Limits", "The company is fictional and all the data is synthetic. The checks can’t tell when a query answers a different question from the one asked."]
+  ],
+  "chart": {
+    "title": "The checks stopped 43 of 48 wrong answers of the kinds they look for",
+    "unit": "%",
+    "bars": [["Inconsistent spelling", 100], ["Value that doesn’t exist", 100], ["Weekly counts added up", 100], ["Mixed units", 100], ["Join repeats rows", 61.5, 1], ["Other kinds of mistake", 0]],
+    "note": "Share stopped among 84 deliberately broken queries that still ran and gave a wrong answer. None of 24 correct queries was stopped."
+  },
+  "stack": "Python, LangChain, SQL, Streamlit, Claude API",
+  "context": "Personal project, built with Claude Code",
+  "links": [["Code on GitHub", "https://github.com/yoishik16/genai-analytics-assistant"]]
+}
