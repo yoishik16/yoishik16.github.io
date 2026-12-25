@@ -14,7 +14,7 @@
   ],
   "stack": "Claude skill, Python, SQL, SQLite, Excel and CSV",
   "context": "Personal project",
-  "links": [["Read the example memo", "decision-memo/"], ["Get the skill", "decision-memo/SKILL.md"]],
+  "links": [["Read the example memo", "decision-memo/"], ["Code on GitHub", "https://github.com/yoishik16/decision-memo"]],
   "chart": {
     "title": "Wiring’s lead goes once you count what an inspection can fix",
     "unit": "M",
