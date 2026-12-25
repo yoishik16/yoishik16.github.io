@@ -1,0 +1,11 @@
+[
+  {"org": "Super.com", "role": "Quality Intern, Travel & AI Enablement", "when": "Sept 2026 to present", "points": [
+    "Build AI agents that automate alert triage and investigation, scoped with the engineers and operations staff who use them.",
+    "Trace the root cause of quality and reliability issues on a high-volume booking platform and prioritize fixes by customer and revenue impact."]},
+  {"org": "Amazon", "role": "Industrial Engineering Intern", "when": "June to Aug 2026", "points": [
+    "Led improvement projects on the packing line at a robotics fulfillment center, from watching the work to rolling out the change.",
+    "Turned what associates and area managers told me into new workstation layouts and standard work, tested on the floor."]},
+  {"org": "FedEx Ground", "role": "Engineering & Operations Analyst Intern", "when": "May 2024 to Aug 2025", "points": [
+    "Automated throughput, sort accuracy and on-time reporting with SQL and Excel, cutting manual reporting time by 80%.",
+    "Ran time studies on sort and load operations to set labour standards, and wrote the SOPs and training that went with them."]}
+]

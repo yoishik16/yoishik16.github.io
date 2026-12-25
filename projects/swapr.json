@@ -1,0 +1,11 @@
+{
+  "order": 80,
+  "featured": false,
+  "id": "swapr",
+  "name": "Swapr",
+  "year": "2026",
+  "summary": "A clothing swap platform for U of T students. I founded it and built it with a team, working on sign-up checks, the backend test suite and the security scanning pipeline.",
+  "stack": "Java, Spring Boot, Docker, Trivy, GitLeaks",
+  "context": "Founder and team member, University of Toronto",
+  "links": [["Code on GitHub", "https://github.com/yoishik16/swapr-security"]]
+}

@@ -1,0 +1,11 @@
+{
+  "order": 70,
+  "featured": false,
+  "id": "capstone",
+  "name": "Pediatric radiation therapy capstone",
+  "year": "In progress",
+  "summary": "A system to help children get through radiation therapy, designed with hospital stakeholders by a six-person engineering team.",
+  "stack": "Requirements, stakeholder meetings, milestone planning",
+  "context": "With Princess Margaret Cancer Centre",
+  "links": []
+}

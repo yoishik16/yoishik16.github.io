@@ -1,0 +1,23 @@
+{
+  "order": 90,
+  "featured": true,
+  "id": "eyedentify",
+  "name": "EyeDentify",
+  "year": "2025",
+  "summary": "A model that reads retinal scans and sorts them into three diseases or healthy, trained on 12,000 images.",
+  "points": [
+    ["Problem", "Reading optical coherence tomography scans by hand is slow and prone to error."],
+    ["My part", "The data pipeline: removing corrupt files, checking labels, resizing and normalizing, and splitting so every class is evenly represented."],
+    ["Result", "ResNet-18 reached 91.3% test accuracy. It beat both the deeper networks and the classical baseline."],
+    ["Limits", "This is a course project on public data. It has not been tested in a clinic."]
+  ],
+  "chart": {
+    "title": "The smaller network won",
+    "unit": "%",
+    "bars": [["ResNet-18", 91.3, 1], ["VGG-11", 80.4], ["AlexNet", 78.8], ["VGG-16", 78.1], ["ResNet-50", 72.0], ["SVM baseline", 54.4]],
+    "note": "Test accuracy across four balanced classes, where guessing would score 25%."
+  },
+  "stack": "Python, PyTorch, scikit-learn",
+  "context": "Team project, University of Toronto",
+  "links": [["Code on GitHub", "https://github.com/AnitraRoy/EyeDentify"]]
+}

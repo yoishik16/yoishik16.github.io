@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yoishik Rakshit</title>
+<meta name="claude:search" content="Personal portfolio website for an industrial engineer who builds software. Shows projects with their results, work experience, skills and contact links. The top of the page is an interactive blue and white map of Toronto collision risk where a visitor can compare speed camera layouts or place ten cameras themselves.">
+<meta name="description" content="Yoishik Rakshit is an industrial engineering student at the University of Toronto who builds AI agents, data tools and optimization models for operations teams.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band hero" id="top">
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://github.com/yoishik16">GitHub</a></nav>
+  <div class="split">
+    <div class="intro">
+      <h1>Yoishik Rakshit</h1>
+      <p class="lead">I’m an industrial engineer who builds software. I work with the people running an operation, find what slows them down, and build the tool that fixes it.</p>
+      <p>I currently build AI agents that triage and investigate alerts at Super.com. Before that I worked at Amazon and FedEx Ground. I graduate from the University of Toronto in April 2027.</p>
+      <p class="cta"><a class="btn" href="#projects">See projects</a><a class="btn line" href="https://linkedin.com/in/yoishik-rakshit">LinkedIn</a></p>
+    </div>
+    <figure>
+      <div class="modes" role="group" aria-label="Camera layout">
+        <button id="m-city" aria-pressed="false">City’s 198 cameras</button><button id="m-model" aria-pressed="true">Model’s 150</button><button id="m-own" aria-pressed="false">Place 10 yourself</button>
+      </div>
+      <canvas id="map" tabindex="0" role="img" aria-label="Map of Toronto drawn from collision records. Dots near a speed camera are white."></canvas>
+      <figcaption>
+        <strong id="pct">68%</strong>
+        <span id="say" aria-live="polite">of Toronto’s collision risk is within 500 m of a camera when the model picks the 150 sites.</span>
+        <span id="tools" hidden><button id="undo">Undo</button><button id="clear">Clear</button></span>
+      </figcaption>
+      <p class="key">Each dot is a 500 m square, sized by collision risk. White dots are near a camera. From <a href="#opticam">OptiCam</a>, using Toronto Open Data. The city’s list includes 49 planned cameras.</p>
+    </figure>
+  </div>
+</header>
+<main>
+<section class="band" id="projects">
+  <h2>Projects</h2>
+<article id="opticam"><div class="head"><h3>OptiCam</h3><p class="lead">Where should Toronto put its speed cameras? We mapped the city's collision records onto a 500 m grid and solved for the camera sites that sit near the most risk.</p></div>
+<div class="body"><dl><div><dt>Problem</dt><dd>How well do the city's speed cameras line up with the places where collisions happen?</dd></div><div><dt>My part</dt><dd>Cleaning and merging the collision, weather and camera data, the exploratory analysis, the optimization model and its sensitivity runs.</dd></div><div><dt>Result</dt><dd>150 sites chosen by the model cover 68% of weighted collision risk. The 198 on the city's list cover 27%.</dd></div><div><dt>Limits</dt><dd>Covered means within 500 m of a camera. The model measures reach, not how many crashes a camera would prevent.</dd></div></dl><div class="chart"><h4>Doubling a camera's reach matters more than adding 100 cameras</h4><div class="bar"><span>250 cameras, 500 m reach</span><b>85.1%</b><i style="width:100.0%"></i></div><div class="bar hit"><span>150 cameras, 500 m reach</span><b>68.1%</b><i style="width:80.0%"></i></div><div class="bar"><span>250 cameras, 250 m reach</span><b>46.5%</b><i style="width:54.6%"></i></div><div class="bar"><span>150 cameras, 250 m reach</span><b>34.5%</b><i style="width:40.5%"></i></div><p>Share of weighted collision risk covered. The highlighted run is the one on the map above.</p></div></div>
+<p class="meta"><span>Team project, University of Toronto, 2025</span><span>Python, PuLP, GeoPandas, pandas, scikit-learn</span><a href="https://github.com/AnitraRoy/OptiCam">Code on GitHub</a></p></article>
+<article id="eyedentify"><div class="head"><h3>EyeDentify</h3><p class="lead">A model that reads retinal scans and sorts them into three diseases or healthy, trained on 12,000 images.</p></div>
+<div class="body"><dl><div><dt>Problem</dt><dd>Reading optical coherence tomography scans by hand is slow and prone to error.</dd></div><div><dt>My part</dt><dd>The data pipeline: removing corrupt files, checking labels, resizing and normalizing, and splitting so every class is evenly represented.</dd></div><div><dt>Result</dt><dd>ResNet-18 reached 91.3% test accuracy. It beat both the deeper networks and the classical baseline.</dd></div><div><dt>Limits</dt><dd>This is a course project on public data. It has not been tested in a clinic.</dd></div></dl><div class="chart"><h4>The smaller network won</h4><div class="bar hit"><span>ResNet-18</span><b>91.3%</b><i style="width:100.0%"></i></div><div class="bar"><span>VGG-11</span><b>80.4%</b><i style="width:88.1%"></i></div><div class="bar"><span>AlexNet</span><b>78.8%</b><i style="width:86.3%"></i></div><div class="bar"><span>VGG-16</span><b>78.1%</b><i style="width:85.5%"></i></div><div class="bar"><span>ResNet-50</span><b>72.0%</b><i style="width:78.9%"></i></div><div class="bar"><span>SVM baseline</span><b>54.4%</b><i style="width:59.6%"></i></div><p>Test accuracy across four balanced classes, where guessing would score 25%.</p></div></div>
+<p class="meta"><span>Team project, University of Toronto, 2025</span><span>Python, PyTorch, scikit-learn</span><a href="https://github.com/AnitraRoy/EyeDentify">Code on GitHub</a></p></article>
+<ul class="more"><li id="swapr"><h3>Swapr</h3><div><p>A clothing swap platform for U of T students. I founded it and built it with a team, working on sign-up checks, the backend test suite and the security scanning pipeline.</p><p class="meta"><span>Founder and team member, University of Toronto, 2026</span><span>Java, Spring Boot, Docker, Trivy, GitLeaks</span><a href="https://github.com/yoishik16/swapr-security">Code on GitHub</a></p></div></li>
+<li id="capstone"><h3>Pediatric radiation therapy capstone</h3><div><p>A system to help children get through radiation therapy, designed with hospital stakeholders by a six-person engineering team.</p><p class="meta"><span>With Princess Margaret Cancer Centre, in progress</span><span>Requirements, stakeholder meetings, milestone planning</span></p></div></li></ul>
+</section>
+<section class="band tint" id="experience">
+  <h2>Experience</h2>
+<article class="job"><div><h3>Super.com</h3><p>Quality Intern, Travel &amp; AI Enablement</p><p>Sept 2026 to present</p></div><ul><li>Build AI agents that automate alert triage and investigation, scoped with the engineers and operations staff who use them.</li><li>Trace the root cause of quality and reliability issues on a high-volume booking platform and prioritize fixes by customer and revenue impact.</li></ul></article>
+<article class="job"><div><h3>Amazon</h3><p>Industrial Engineering Intern</p><p>June to Aug 2026</p></div><ul><li>Led improvement projects on the packing line at a robotics fulfillment center, from watching the work to rolling out the change.</li><li>Turned what associates and area managers told me into new workstation layouts and standard work, tested on the floor.</li></ul></article>
+<article class="job"><div><h3>FedEx Ground</h3><p>Engineering &amp; Operations Analyst Intern</p><p>May 2024 to Aug 2025</p></div><ul><li>Automated throughput, sort accuracy and on-time reporting with SQL and Excel, cutting manual reporting time by 80%.</li><li>Ran time studies on sort and load operations to set labour standards, and wrote the SOPs and training that went with them.</li></ul></article>
+</section>
+<section class="band" id="skills">
+  <h2>Education and skills</h2>
+  <dl class="facts">
+    <div><dt>Degree</dt><dd>BASc, Industrial Engineering, University of Toronto. Minors in AI Engineering and Business. Graduating April 2027.</dd></div>
+    <div><dt>AI and software</dt><dd>Python, SQL, Java, LangChain, PyTorch, Spring Boot, PostgreSQL, Docker, Git</dd></div>
+    <div><dt>Data and operations</dt><dd>Optimization, simulation, design of experiments, Power BI, Tableau, Excel and VBA</dd></div>
+    <div><dt>Product</dt><dd>Requirements gathering, user research, prioritization, root cause analysis, cost benefit analysis</dd></div>
+  </dl>
+</section>
+</main>
+<footer class="band hero" id="contact">
+  <h2>Contact</h2>
+  <p class="lead">I’m looking for full-time roles starting after April 2027. Email is the fastest way to reach me.</p>
+  <p class="cta"><a class="btn" href="mailto:yoishik16@gmail.com">yoishik16@gmail.com</a><a class="btn line" href="https://linkedin.com/in/yoishik-rakshit">LinkedIn</a><a class="btn line" href="https://github.com/yoishik16">GitHub</a></p>
+</footer>
+<script src="map-data.js"></script>
+<script src="map.js"></script>
+</body>
+</html>
