@@ -149,7 +149,7 @@ async function paint() {
   $('block').replaceChildren(...[['Address', info.address], ['Zone', info.zone.label], ['Lot', `${site.area.toFixed(0)} m²`], ['Frontage and depth', `${site.frontage.toFixed(1)} × ${site.depth.toFixed(1)} m`]].map(([a, b]) => h('div', {}, h('dt', {}, a), h('dd', {}, b))));
 
   const f = n('fail'), u = n('unsure'), rules = k => `${k} rule${k === 1 ? '' : 's'}`;
-  const v = f ? `As drawn, this breaks ${rules(f)}.` : u ? `Nothing breaks a rule so far. ${u} still need${u === 1 ? 's' : ''} an answer.` : `This passes all ${r.checks.length} rules checked.`;
+  const v = f ? `As drawn, this breaks ${f === 1 ? 'one rule' : rules(f)}.` : u ? `Nothing breaks a rule so far. ${u === 1 ? 'One' : u} still need${u === 1 ? 's' : ''} an answer.` : `This passes all ${r.checks.length} rules checked.`;
   if ($('verdict').textContent !== v) $('verdict').textContent = v;
   const { clauses, version } = await law; $('version').textContent = version.replace(/, including.*to /, ', with amendments to ');
   const opened = new Set([...$('checks').querySelectorAll('details[open]')].map(d => d.dataset.k));

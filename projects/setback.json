@@ -20,5 +20,5 @@
   },
   "stack": "JavaScript, SVG, ArcGIS REST, computational geometry, GitHub Actions",
   "context": "Personal project, built with Claude Code",
-  "links": [["Try it on an address", "setback/"]]
+  "links": [["Try it on an address", "setback/"], ["Code on GitHub", "https://github.com/yoishik16/setback"]]
 }
