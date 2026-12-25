@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Logistics operations copilot</title>
+<meta name="claude:search" content="An operations control tower for a fictional parcel network. A metro-style map shows hubs and slow lanes, a copilot answers questions about late shipments and shows the queries behind each answer, and proposed actions wait for human approval. Runs on synthetic data. Also: shipment tracking dashboard, supply chain AI agent demo.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Logistics operations copilot</h1>
+  <p>Ask why parcels are late, see the queries behind the answer, and approve what happens next.</p>
+  <p class="small">Northline Parcel is fictional and all data here is synthetic. Snapshot taken <span id="as-of">loading</span>.</p>
+</header>
+<main>
+  <section id="top">
+    <div id="network">
+      <h2 id="headline">Loading the network</h2>
+      <svg id="map" role="group" aria-label="Network map. Circles are hubs with the number of parcels waiting."></svg>
+      <p class="small">The number in each circle is parcels waiting at that hub. Red marks hubs and lanes running at least 30% slower than standard. Select a hub to list its parcels.</p>
+    </div>
+    <div id="copilot">
+      <h2>Ask the copilot</h2>
+      <p class="small" id="mode">Loading</p>
+      <div id="log" aria-live="polite"></div>
+      <div id="examples"></div>
+      <form id="ask">
+        <label for="question" class="hidden">Your question</label>
+        <input id="question" autocomplete="off" maxlength="2000" placeholder="Ask about hubs, lanes or shipments">
+        <button id="send">Ask</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="approvals">
+    <h2>Waiting for approval</h2>
+    <div id="queue"><p>Nothing yet. When you ask the copilot to prepare something, it appears here and nothing happens until you approve it.</p></div>
+  </section>
+
+  <section id="list">
+    <h2>Shipments</h2>
+    <div class="filters">
+      <label>Status <select id="f-status">
+        <option value="late">Late or predicted late</option><option value="overdue">Overdue</option>
+        <option value="predicted_late">Predicted late</option><option value="at_risk">At risk</option>
+        <option value="on_track">On track</option><option value="delivered_late">Delivered late</option>
+        <option value="delivered_on_time">Delivered on time</option></select></label>
+      <label>Customer <select id="f-customer"><option value="">All</option></select></label>
+      <label>Waiting at <select id="f-hub"><option value="">Anywhere</option></select></label>
+    </div>
+    <p id="count" class="small"></p>
+    <table class="stack">
+      <thead><tr><th>Shipment</th><th>Customer</th><th>Route</th><th>Status</th><th>Against promise</th><th>Main cause</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <section id="how">
+    <h2>How well does it work?</h2>
+    <div class="cols">
+      <div>
+        <h3>Spotting late parcels early</h3>
+        <p id="detector-text"></p>
+        <div id="bars"></div>
+      </div>
+      <div>
+        <h3>Answering correctly</h3>
+        <p>The test set has <span id="case-count"></span> questions with known answers. It includes a question the data cannot answer, a shipment that does not exist, and a note that tries to give the agent orders.</p>
+        <div id="eval"><p>It needs a live model, so it cannot run on this page right now.</p></div>
+      </div>
+      <div>
+        <h3>What the agent can and cannot do</h3>
+        <p>The model picks from seven tools and fills in their parameters. Six run fixed, read-only SQL. The seventh puts a proposal in the approval list. It never writes its own SQL and has no way to change a shipment or contact anyone.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+<script src="vendor/sql-wasm-inline.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -13,7 +13,7 @@ const projects = readdirSync(at('projects/')).filter(f => f.endsWith('.json'))
 const chart = c => {
   const max = Math.max(...c.bars.map(b => b[1]));
   return `<div class="chart"><h4>${esc(c.title)}</h4>${c.bars.map(([l, v, hit]) =>
-    `<div class="bar${hit ? ' hit' : ''}"><span>${esc(l)}</span><b>${v.toFixed(1)}${esc(c.unit)}</b><i style="width:${(v / max * 100).toFixed(1)}%"></i></div>`).join('')}<p>${esc(c.note)}</p></div>`;
+    `<div class="bar${hit ? ' hit' : ''}"><span>${esc(l)}</span><b>${v}${esc(c.unit)}</b><i style="width:${(v / max * 100).toFixed(1)}%"></i></div>`).join('')}<p>${esc(c.note)}</p></div>`;
 };
 
 const featured = p => `<article id="${esc(p.id)}"><div class="head"><h3>${esc(p.name)}</h3><p class="lead">${esc(p.summary)}</p></div>
