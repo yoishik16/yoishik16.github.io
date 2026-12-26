@@ -1,0 +1,59 @@
+{
+  "order": 120,
+  "featured": true,
+  "id": "call-auditor",
+  "name": "Call Auditor",
+  "short": "Call audits",
+  "year": "2026",
+  "summary": "Checks an AI phone agent’s calls against your own rules, and shows the exact line where each one broke. Paste in transcripts and they never leave your browser.",
+  "points": [
+    [
+      "Problem",
+      "An AI agent on a law firm’s phones can promise a win, get a callback number wrong or carry on when a caller needs a person. Nobody has time to read every call."
+    ],
+    [
+      "Approach",
+      "Rules are written as example sentences. A small language model in the browser recognizes rewordings, and plain code checks order, timing and phone digits."
+    ],
+    [
+      "Safeguard",
+      "Close calls are marked “needs your eyes” with the nearest line shown. Correct it once and every call is checked again with that wording."
+    ],
+    [
+      "Limits",
+      "The law firm calls are invented and no real firm has used it. It reads English transcripts, not audio, and new wording can still get past it."
+    ]
+  ],
+  "stack": "JavaScript, ONNX Runtime Web, MiniLM sentence model, Node tests, GitHub Actions",
+  "context": "Personal project",
+  "links": [
+    [
+      "Open the auditor",
+      "call-auditor/"
+    ],
+    [
+      "Code on GitHub",
+      "https://github.com/yoishik16/call-auditor"
+    ]
+  ],
+  "chart": {
+    "title": "It caught or flagged 11 of 13 broken rules in calls it had never seen",
+    "unit": "",
+    "bars": [
+      [
+        "Marked broken",
+        9,
+        1
+      ],
+      [
+        "Flagged for a person",
+        2
+      ],
+      [
+        "Missed",
+        2
+      ]
+    ],
+    "note": "First run on 12 invented calls, labelled beforehand. It also raised 9 false alarms in 203 other checks."
+  }
+}

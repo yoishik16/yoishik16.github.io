@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Call Auditor</title>
+<meta name="description" content="Check an AI phone agent's calls against your own rules, and see the exact line where each one broke. Runs in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23f2c230'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h9' stroke='%231d2529' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Call Auditor</h1>
+  <nav id="tabs" aria-label="Sections"></nav>
+  <p id="engine" role="status"></p>
+</header>
+<main id="main"><noscript>This page needs JavaScript to read your calls.</noscript></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
