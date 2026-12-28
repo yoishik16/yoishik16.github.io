@@ -14,7 +14,7 @@
   ],
   "stack": "JavaScript, SQL, DuckDB, SciPy and statsmodels for checking, Node tests",
   "context": "Personal project",
-  "links": [["Open the lab", "dropoff-lab/"]],
+  "links": [["Open the lab", "dropoff-lab/"], ["Code on GitHub", "https://github.com/yoishik16/dropoff-lab"]],
   "chart": {
     "title": "The men’s email more than doubled purchases",
     "unit": "%",
