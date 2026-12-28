@@ -1,0 +1,24 @@
+{
+  "order": 123,
+  "featured": true,
+  "id": "familiar-roads",
+  "name": "Familiar Roads",
+  "short": "Faster delivery routes",
+  "year": "2026",
+  "summary": "Finds a faster order for delivery stops while keeping to the way drivers already work. Try it on real routes or paste in your own stops.",
+  "points": [
+    ["Problem", "The fastest route on a screen often gets ignored, because the driver knows things the software doesn’t. Leaving it all to the driver costs time."],
+    ["Approach", "A model learned from 110,064 real choices which area a driver goes to next, and gets it right 83% of the time on new routes. The planner then changes the order only where the time saved is worth it."],
+    ["Result", "On 3,052 real routes it had never seen, the plan cut estimated driving by 7.9%, or 15.5 minutes a route. That is 74% of the most that could be saved, while staying 39% closer to the driver’s own order than the fastest plan."],
+    ["Limits", "The savings are estimates from average drive times, not timed drives. The routes are public research data from 2018. I didn’t compare it with commercial software."]
+  ],
+  "stack": "JavaScript, Python, SciPy, LightGBM and LKH for comparison, OpenStreetMap and OSRM",
+  "context": "Personal project",
+  "links": [["Plan a route", "familiar-roads/"], ["Read the memo", "familiar-roads/memo.html"]],
+  "chart": {
+    "title": "Most of the saving survives when drivers’ habits are kept",
+    "unit": "%",
+    "bars": [["Fastest on paper", 10.6], ["Keeps habits", 7.9, 1], ["Keeps habits, stronger", 6.4]],
+    "note": "Estimated driving time saved against the driver’s own order, on 3,052 routes from a public Amazon research data set."
+  }
+}

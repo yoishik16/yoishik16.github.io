@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; connect-src 'self' https://router.project-osrm.org https://nominatim.openstreetmap.org; base-uri 'none'; form-action 'none'">
+<title>Familiar Roads</title>
+<meta name="description" content="Find a faster order for your delivery stops without throwing out the way your drivers already work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23123f38'/%3E%3Cpath d='M7 25V14q0-5 5-5h8' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M18 3l8 6-8 6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Familiar Roads</h1>
+  <nav aria-label="Pages"><a href="./" aria-current="page">Planner</a><a href="memo.html">The memo</a></nav>
+</header>
+<main>
+  <section class="side" aria-label="Route">
+    <div class="tabs" role="tablist" aria-label="Which stops">
+      <button role="tab" id="tab-real" aria-controls="pane-real" aria-selected="true">A real route</button>
+      <button role="tab" id="tab-own" aria-controls="pane-own" aria-selected="false" tabindex="-1">Your stops</button>
+    </div>
+    <div id="pane-real" role="tabpanel" aria-labelledby="tab-real">
+      <label for="route">Delivery route, 2018</label>
+      <select id="route"></select>
+    </div>
+    <div id="pane-own" role="tabpanel" aria-labelledby="tab-own" hidden>
+      <label for="stops">Stops, one address per line, starting point first</label>
+      <textarea id="stops" rows="8" spellcheck="false" placeholder="100 Queen St W, Toronto&#10;290 Bremner Blvd, Toronto&#10;317 Dundas St W, Toronto"></textarea>
+      <p class="row"><label class="file">Open a CSV<input type="file" id="stopfile" accept=".csv,.txt,.tsv"></label><button class="quiet" id="example">Use an example</button></p>
+      <p class="row fields"><label>Leave at <input type="time" id="leave" value="09:00"></label><label>Minutes per stop <input type="number" id="mins" value="3" min="0" max="240"></label></p>
+      <label class="check"><input type="checkbox" id="back" checked> Come back to the start</label>
+      <details><summary>Time windows, areas and past routes</summary>
+        <p>Use a CSV with any of these columns: address, lat, lng, area, minutes, open, close. With lat and lng, no address lookup is needed.</p>
+        <label for="past">Past routes, so the plan learns your order of areas</label>
+        <textarea id="past" rows="4" spellcheck="false" placeholder="route,area&#10;Monday,Annex&#10;Monday,Kensington"></textarea>
+        <label class="file">Open past routes<input type="file" id="pastfile" accept=".csv,.txt,.tsv"></label>
+      </details>
+      <button id="plan" class="go">Plan the route</button>
+      <p class="fine">Addresses are looked up by OpenStreetMap and positions are sent to the OSRM demo server for drive times. Leave out names and anything private. Up to 99 stops.</p>
+    </div>
+    <p id="status" role="status"></p>
+    <div id="result" hidden>
+      <label for="blend">How far may the plan move from <span id="whose">the driver’s</span> habits?</label>
+      <input type="range" id="blend" min="0" max="4" step="1" value="2" list="ticks">
+      <p class="ends"><span>Keep it familiar</span><span>Fastest on paper</span></p>
+      <p id="saving"></p>
+      <table id="compare"></table>
+      <div class="row"><button id="csv">Download the order</button><button class="quiet" id="print">Print</button></div>
+      <p id="phone" hidden></p>
+    </div>
+  </section>
+  <section class="mapside" aria-label="Map">
+    <div id="map"></div>
+    <div class="legend" role="group" aria-label="Lines on the map">
+      <label><input type="checkbox" id="showplan" checked><i class="plan"></i>Plan</label>
+      <label><input type="checkbox" id="showold"><i class="old"></i><span id="oldname">Driver’s order</span></label>
+    </div>
+  </section>
+  <section class="list" aria-label="Stop order"><h2 id="listname">Stop order</h2><ol id="order"></ol></section>
+</main>
+<footer>
+  <p>By <a href="https://yoishik16.github.io/">Yoishik Rakshit</a>. An independent project, not made for or used by any delivery company.</p>
+  <p>Example routes: 2021 Amazon Last Mile Routing Research Challenge Data Set, <a href="https://registry.opendata.aws/amazon-last-mile-challenges/">Registry of Open Data on AWS</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>, trimmed and rounded. Drive times there are averages, not live traffic.</p>
+</footer>
+<script src="vendor/leaflet.js"></script>
+<script src="engine.js"></script>
+<script src="habits.js"></script>
+<script src="stops.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

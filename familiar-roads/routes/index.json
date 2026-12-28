@@ -1,0 +1,37 @@
+[
+ {
+  "file": "austin.json",
+  "city": "Austin",
+  "stops": 133,
+  "date": "2018-06-13",
+  "id": "RouteID_00ae3f5e-a708-4c37-b9c4-ebd3964dbdac"
+ },
+ {
+  "file": "boston.json",
+  "city": "Boston",
+  "stops": 175,
+  "date": "2018-06-07",
+  "id": "RouteID_014dfd33-5c79-4825-8aa6-fce1e9d19a8e"
+ },
+ {
+  "file": "chicago.json",
+  "city": "Chicago",
+  "stops": 182,
+  "date": "2018-06-16",
+  "id": "RouteID_0146967a-4770-4799-8e8b-870d00c0209f"
+ },
+ {
+  "file": "los-angeles.json",
+  "city": "Los Angeles",
+  "stops": 165,
+  "date": "2018-06-17",
+  "id": "RouteID_00092558-dece-4fb7-8d0d-7d0df3a4864e"
+ },
+ {
+  "file": "seattle.json",
+  "city": "Seattle",
+  "stops": 171,
+  "date": "2018-07-02",
+  "id": "RouteID_0085d8a2-71a3-4205-9c46-e62139eca47b"
+ }
+]

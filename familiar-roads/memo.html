@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; connect-src 'self' https://router.project-osrm.org https://nominatim.openstreetmap.org; base-uri 'none'; form-action 'none'">
+<title>Give drivers a faster route they will still recognize</title>
+<meta name="description" content="A memo on 3,052 real delivery routes: how much driving can be saved while keeping to the way drivers work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23123f38'/%3E%3Cpath d='M7 25V14q0-5 5-5h8' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M18 3l8 6-8 6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><a href="./" style="text-decoration:none">Familiar Roads</a></h1>
+  <nav aria-label="Pages"><a href="./">Planner</a><a href="memo.html" aria-current="page">The memo</a></nav>
+</header>
+<main class="memo">
+<h2 class="title">Give drivers a faster route they will still recognize</h2>
+<p>Yoishik Rakshit, December 2026. An independent study on public data, written in the style of an internal six-page memo. No delivery company asked for it, reviewed it or uses it.</p>
+<h2>What I recommend</h2>
+<p>A delivery station should pilot route plans that are allowed to change a driver’s order only where the time saved is worth the disruption. On 3,052 real routes the planner had never seen, this cut estimated driving by 7.9%, or 15.5 minutes a route, compared with the order the drivers chose. That is 3.8% of the whole route, because most of the day is spent at the door.</p>
+<p>Chasing the shortest route instead would save 10.6%. I don’t recommend it. It gives up most of what drivers know about their areas to gain another five minutes, and those five minutes depend on average drive times being right.</p>
+<p>These savings are on paper. The next step is a four-week pilot that measures the clock.</p>
+<h2>The problem</h2>
+<p>Route software plans an order of stops. Drivers often change it. They know which street is blocked by school pickup, which building has one slow elevator, and where the van can stop. A plan that ignores this can be the fastest on a screen and still get thrown out at the first corner.</p>
+<p>The usual answers sit at two ends. One is to enforce the plan. The other is to let each driver decide, which leaves time on the table. This memo asks what sits between them: how much of the saving survives if the plan has to look like something the driver would do?</p>
+<h2>The data</h2>
+<p>I used the data set from the 2021 Amazon Last Mile Routing Research Challenge, which is public for non-commercial use. It holds routes driven in 2018 from 18 stations around Los Angeles, Seattle, Chicago, Boston and Austin. Each has the stops, the order the driver followed, average drive times between every pair of stops, planned time at each stop, and delivery windows.</p>
+<p>The planner learned from 6,112 routes. All results here come from the separate evaluation set of 3,052 routes and 430,179 stops. I chose the recommended setting on 600 of the training routes, before running the evaluation routes.</p>
+<div class="scroll"><table><caption>An average route in the evaluation set</caption><tbody><tr><th scope="row">Stops</th><td>141</td></tr><tr><th scope="row">Driving, in the driver’s order</th><td>3 h 16 min</td></tr><tr><th scope="row">Planned time at stops</th><td>4 h 39 min</td></tr><tr><th scope="row">Stops with a delivery deadline</th><td>9</td></tr></tbody></table></div>
+<p>The split matters. Stop order can only touch the driving. A 10% cut in driving is under 5% of the route, so any claim about route planning should say which one it means.</p>
+<h2>How the planner works</h2>
+<p><strong>It learns where drivers go next.</strong> Each stop belongs to a small area with a code. Whenever a driver finished with an area, they picked the next one from the areas still waiting, about 12 on average. I had 110,064 of those choices to learn from. The model looks at how far away each area is, how the codes relate, and how often drivers at that station made the same move before.</p>
+<p>On the unseen routes it names the driver’s next area 83% of the time. Always guessing the closest area is right 68% of the time. A larger model of boosted trees scored 84% on the tuning routes against 83% for the simple one, so I kept the simple one, which can be read and explained.</p>
+<p><strong>It puts a price on surprise.</strong> A move the model finds unlikely costs extra seconds in the plan. A search then looks for the order with the lowest total of driving, surprise and lateness. One number sets the exchange rate. At zero, the planner ignores habit. As it rises, a change has to save more time to be worth making.</p>
+<p><strong>It checks out as a route finder.</strong> With habit switched off, at the search length used for these results, its answers were on average 0.9% longer than those of LKH, a leading open solver, on 40 training routes. The savings here are therefore slightly understated.</p>
+<h2>What I found</h2>
+<div class="scroll"><table><caption>3,052 unseen routes, compared with the drivers’ own order</caption><thead><tr><th scope="col">Plan</th><th scope="col">Driving saved</th><th scope="col">Minutes a route</th><th scope="col">Difference from driver</th><th scope="col">Late stops</th></tr></thead><tbody>
+<tr><th scope="row">Driver’s order</th><td>0%</td><td>0</td><td>0</td><td>469</td></tr>
+<tr><th scope="row">Always go to the nearest stop</th><td>−2.2%</td><td>−4.4</td><td>0.105</td><td>2,027</td></tr>
+<tr><th scope="row">Fastest on paper</th><td>10.6%</td><td>20.8</td><td>0.081</td><td>45</td></tr>
+<tr><th scope="row">Simple area rule</th><td>8.6%</td><td>16.8</td><td>0.058</td><td>39</td></tr>
+<tr><th scope="row"><strong>Learned habits, recommended</strong></th><td>7.9%</td><td>15.5</td><td>0.049</td><td>65</td></tr>
+<tr><th scope="row">Learned habits, stronger</th><td>6.4%</td><td>12.6</td><td>0.042</td><td>87</td></tr></tbody></table></div>
+<p>“Difference from driver” is the challenge’s own published score. Zero is the same order. Late stops are counted out of 28,354 with a deadline, using the data’s average drive times and planned stop times, so the driver’s figure is an estimate and not a record of what happened that day.</p>
+<p><strong>Drivers are good at this.</strong> They beat the go-to-the-nearest-stop method by 2.2%. There is no large pile of waste here.</p>
+<p><strong>Most of the saving survives.</strong> The recommended plan keeps 74% of the possible saving and is 39% closer to the driver’s order than the fastest plan. It beat the driver’s estimated drive time on 98% of routes. The 95% range for the average saving is 7.7% to 8.1%.</p>
+<p><strong>Learning beats a rule of thumb, by a modest amount.</strong> A simple rule that charges for every area change gets much of the way with no model at all. When both save a little over 6%, the learned version is 23% closer to what the driver did. Nearer 9% the two are about level. If a station has no past routes to learn from, the simple rule is a fair place to start.</p>
+<figure><svg viewBox="0 0 700 365" role="img" aria-label="Drive time saved against difference from the driver for each planner"><path d="M70 257H680" stroke="#c5d0cc"/><text x="60" y="262" text-anchor="end">0.04</text><path d="M70 170H680" stroke="#c5d0cc"/><text x="60" y="175" text-anchor="end">0.06</text><path d="M70 83H680" stroke="#c5d0cc"/><text x="60" y="88" text-anchor="end">0.08</text><text x="164" y="324" text-anchor="middle">6%</text><text x="258" y="324" text-anchor="middle">7%</text><text x="352" y="324" text-anchor="middle">8%</text><text x="445" y="324" text-anchor="middle">9%</text><text x="539" y="324" text-anchor="middle">10%</text><text x="633" y="324" text-anchor="middle">11%</text><path d="M70 300H680" stroke="#17211f"/><polyline points="183,195 408,179 596,78" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="7 6"/><polyline points="201,250 342,217 596,78" fill="none" stroke="#123f38" stroke-width="4"/><circle cx="183" cy="195" r="7" fill="#c2410c" stroke="#fff" stroke-width="2"/><circle cx="408" cy="179" r="7" fill="#c2410c" stroke="#fff" stroke-width="2"/><circle cx="201" cy="250" r="7" fill="#123f38" stroke="#fff" stroke-width="2"/><circle cx="342" cy="217" r="7" fill="#123f38" stroke="#fff" stroke-width="2"/><circle cx="596" cy="78" r="7" fill="#123f38" stroke="#fff" stroke-width="2"/><text x="582" y="70" text-anchor="end">Fastest on paper</text><text x="356" y="237">Learned habits, recommended setting</text><text x="213" y="268">Learned habits, stronger</text><text x="179" y="165">Simple rule: finish an area first</text><text x="375" y="352" text-anchor="middle">Drive time saved against the driver’s own order</text><text x="70" y="24">Difference from the driver (0 is the same order)</text></svg><figcaption>Lower and further right is better. Both lines meet at the fastest plan, where habit is ignored. The solid line shows learned habits and the dashed line the simple rule.</figcaption></figure>
+<p><strong>It holds in every city.</strong> The recommended plan saved 10.0% in Chicago, 8.7% in Austin, 8.5% in Boston, 7.2% in Los Angeles and 6.9% in Seattle.</p>
+<p><strong>It is still a different route.</strong> Only 40% of the plan’s stops are followed by the same next stop the driver chose. With the fastest plan it is 32%. “Familiar” here means the areas come in an order the driver would expect. House by house, a driver will notice changes.</p>
+<h2>What this could be worth</h2>
+<p>At a station running 100 routes a day, 15.5 minutes a route adds up to about 26 driver hours a day on paper. I haven’t put a dollar figure on it, because the value depends on what the time becomes. If it only means finishing earlier, the saving is fuel, overtime and a better day. If it means more stops per route, it is worth more, and drivers should have a say in that.</p>
+<h2>What could make this wrong</h2>
+<ul>
+<li><strong>The drive times are averages.</strong> A driver who took a longer way may have been avoiding traffic that the average hides. Some of the 7.9% is probably not there.</li>
+<li><strong>The fastest order may be harder to work.</strong> The data doesn’t show parking, which side of the street a door is on, or how the van was loaded.</li>
+<li><strong>Loading has to change too.</strong> If packages are loaded in the old order, the time saved on the road is lost searching the van.</li>
+<li><strong>Habits can carry bad practice.</strong> The model copies what drivers did, including detours nobody needed. The price on surprise limits this but doesn’t remove it.</li>
+<li><strong>The routes are from 2018, in five US metro areas.</strong> Rural routes and pickups are not covered.</li>
+</ul>
+<h2>The pilot</h2>
+<p>Run it at one station for four weeks, with drivers who volunteer.</p>
+<ol>
+<li><strong>Before it starts,</strong> learn from the last three months of that station’s routes, and have two experienced drivers mark up ten plans. Fix what they circle.</li>
+<li><strong>Weeks one to four,</strong> pick at random each morning which of the routes get the new plan. The rest keep the current process. Load each van in the order of its plan.</li>
+<li><strong>Measure</strong> actual driving time per stop, on-time deliveries, and how often the driver leaves the plan. Ask each driver one question at the end of the day: would you want this order again?</li>
+</ol>
+<p><strong>Continue</strong> if driving time per stop falls by at least 4%, about half the saving on paper, and on-time deliveries don’t drop. <strong>Stop</strong> if on-time deliveries drop, or if drivers leave the new plans more often than the old ones. If the drivers leave the plan in the same places again and again, treat that as information the model is missing.</p>
+<h2>Questions I would expect</h2>
+<p><strong>Is this better than the software large carriers use?</strong> I don’t know. I had no access to RouteSmart or any other commercial product and did not compare against one. The comparison here is with what drivers did.</p>
+<p><strong>How does it compare with the challenge winners?</strong> They had a different goal, which was to match the driver as closely as possible. <a href="https://arxiv.org/abs/2112.15192">The winning team’s published score</a> is 0.0248, much closer to the driver than any plan here. Their paper also reports that driver routes took 12.9% longer than the shortest ones, close to the gap I found.</p>
+<p><strong>Can a small business use it without area codes or years of data?</strong> Yes. <a href="./">The planner</a> takes a pasted list of stops, groups them by place, and can learn from past routes if you have them. The version of the model it uses, without area codes, saved 8.1% on the same evaluation routes with a difference score of 0.052. Those tests used stops already sorted into areas, plus each station’s history, so expect less from a bare list of addresses.</p>
+<p><strong>Can I check this?</strong> Yes. The same public data is free to download, and the code that rebuilds every number here will be linked from this page.</p>
+<p>Data: 2021 Amazon Last Mile Routing Research Challenge Data Set, from the <a href="https://registry.opendata.aws/amazon-last-mile-challenges/">Registry of Open Data on AWS</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+</main>
+</body>
+</html>
