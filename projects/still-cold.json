@@ -20,5 +20,5 @@
   },
   "stack": "Desk research, service design, prototyping, JavaScript, Python, Playwright",
   "context": "Personal project",
-  "links": [["Read the case study", "still-cold/"], ["Try the prototype", "still-cold/prototype/"]]
+  "links": [["Read the case study", "still-cold/"], ["Try the prototype", "still-cold/prototype/"], ["Code on GitHub", "https://github.com/yoishik16/still-cold"]]
 }
