@@ -1,0 +1,24 @@
+{
+  "order": 122,
+  "featured": true,
+  "id": "dropoff-lab",
+  "name": "Drop-off Lab",
+  "short": "Funnels and A/B tests",
+  "year": "2026",
+  "summary": "Finds the step where shoppers give up, works out what to test there, and makes the call on whether a test worked. Load your own CSV and it never leaves your browser.",
+  "points": [
+    ["Problem", "A funnel chart shows where people leave. It doesn’t say which step to fix first, how long a test would take, or whether last month’s test really won."],
+    ["Approach", "It counts visits through each step, then uses the shop’s own traffic to compare tests. On 2.7 million real store events, a product page test would settle in 1.7 weeks and a cart test in 4.2, for the same payoff."],
+    ["Safeguard", "A result only ships if the groups are even, the whole likely range is a gain and nothing else got worse. The funnel was rebuilt in SQL and the statistics checked against SciPy, and both match."],
+    ["Limits", "The store and the email test are public data from two different companies, and I ran neither. It expects an even split and doesn’t know your profit margin."]
+  ],
+  "stack": "JavaScript, SQL, DuckDB, SciPy and statsmodels for checking, Node tests",
+  "context": "Personal project",
+  "links": [["Open the lab", "dropoff-lab/"]],
+  "chart": {
+    "title": "The men’s email more than doubled purchases",
+    "unit": "%",
+    "bars": [["Men’s email", 1.25, 1], ["Women’s email", 0.88], ["No email", 0.57]],
+    "note": "Share of customers who bought within two weeks, in a public test on 64,000 past customers (Hillstrom, 2008). Both emails beat no email, and the men’s beat the women’s."
+  }
+}
