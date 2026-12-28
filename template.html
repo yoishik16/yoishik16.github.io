@@ -11,26 +11,28 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="yellow" id="top">
-  <div class="wrap">
+<header id="top">
+  <div class="dark wrap bar-top">
+    <h1>Yoishik Rakshit</h1>
     <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://github.com/yoishik16">GitHub</a></nav>
-    <div class="intro">
-      <h1>Yoishik Rakshit</h1>
-      <div>
-        <p class="lead">I’m an industrial engineer who builds software. I find what slows an operation down, then build the tool that fixes it.</p>
-        <p>Building AI agents at Super.com now. Amazon and FedEx Ground before that. Graduating from the University of Toronto in April 2027.</p>
-      </div>
-    </div>
   </div>
-  <svg id="line" role="img" aria-label="A parcel line with three workstations: sort, pack and check. Parcels pile up behind the slowest one."></svg>
-  <div class="floor">
-    <div class="wrap panel">
-      <p class="rate"><strong id="rate">19</strong><span>parcels a minute</span></p>
-      <p id="story" aria-live="polite">This line is jammed. Everything is waiting on Sort, where parcels are read by hand.</p>
-      <p class="cta"><button class="btn" id="fix">Fix Sort</button><button class="btn line" id="pause">Pause</button></p>
+  <canvas id="field" role="img" aria-label="Bands of red, pink and peach that gather into the words Yoishik Rakshit as a neural network learns to write them."></canvas>
+  <div class="dark wrap panel">
+    <div>
+      <p id="story">A small neural network is learning to write my name. It started from random numbers when you opened this page, and it’s training in your browser.</p>
+      <p class="stats"><span>Step <b id="step">0</b></span><span>Match <b id="match">0%</b></span><span><b>10,473</b> numbers to learn</span></p>
     </div>
+    <form id="teach">
+      <label for="word">Teach it a word, or draw on the picture</label>
+      <div><input id="word" maxlength="18" autocomplete="off" spellcheck="false" placeholder="Your name"><button class="btn">Teach</button></div>
+      <div><button type="button" id="forget">Forget everything</button><button type="button" id="pause">Pause</button></div>
+    </form>
   </div>
 </header>
+<section class="band pink intro" aria-label="About">
+  <p class="big">I’m an industrial engineer who builds AI tools. I find what slows an operation down, then build the thing that fixes it.</p>
+  <p class="lead">Building AI agents at Super.com now. Amazon and FedEx Ground before that. Graduating from the University of Toronto in April 2027.</p>
+</section>
 <main>
 <section class="band" id="projects">
   <h2>Projects</h2>
@@ -52,12 +54,12 @@
   </dl>
 </section>
 </main>
-<footer class="band yellow" id="contact">
+<footer class="band pink" id="contact">
   <h2>Contact</h2>
   <p class="lead">I’m looking for full-time roles starting after April 2027. Email is the fastest way to reach me.</p>
   <p class="cta"><a class="btn" href="mailto:yoishik16@gmail.com">yoishik16@gmail.com</a><a class="btn line" href="https://linkedin.com/in/yoishik-rakshit">LinkedIn</a><a class="btn line" href="https://github.com/yoishik16">GitHub</a></p>
 </footer>
-<script src="line.js"></script>
+<script src="field.js"></script>
 <script src="map-data.js"></script>
 <script src="map.js"></script>
 </body>

@@ -24,11 +24,12 @@ const small = p => `<li id="${esc(p.id)}"><h3>${esc(p.name)}</h3><div><p>${esc(p
 
 const job = j => `<article class="job"><div><h3>${esc(j.org)}</h3><p>${esc(j.role)}</p><p>${esc(j.when)}</p></div><ul>${j.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>`;
 
-// Each project is also a parcel at the top of the section; `short` is its label.
-const parcel = p => `<a href="#${esc(p.id)}"><span>${esc(p.short || p.name)}</span></a>`;
+// Each project gets a tile at the top of the section; `short` is its label.
+// field.js fills the tile with the output of a small untrained network seeded by the project's id.
+const tile = p => `<a href="#${esc(p.id)}"><canvas aria-hidden="true"></canvas><span>${esc(p.short || p.name)}</span></a>`;
 
 const fill = {
-  DOCK: projects.map(parcel).join(''),
+  DOCK: projects.map(tile).join(''),
   FEATURED: projects.filter(p => p.featured).map(featured).join('\n'),
   MORE: `<ul class="more">${projects.filter(p => !p.featured).map(small).join('\n')}</ul>`,
   JOBS: json('experience.json').map(job).join('\n'),

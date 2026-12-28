@@ -11,30 +11,32 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="yellow" id="top">
-  <div class="wrap">
+<header id="top">
+  <div class="dark wrap bar-top">
+    <h1>Yoishik Rakshit</h1>
     <nav aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="https://github.com/yoishik16">GitHub</a></nav>
-    <div class="intro">
-      <h1>Yoishik Rakshit</h1>
-      <div>
-        <p class="lead">I’m an industrial engineer who builds software. I find what slows an operation down, then build the tool that fixes it.</p>
-        <p>Building AI agents at Super.com now. Amazon and FedEx Ground before that. Graduating from the University of Toronto in April 2027.</p>
-      </div>
-    </div>
   </div>
-  <svg id="line" role="img" aria-label="A parcel line with three workstations: sort, pack and check. Parcels pile up behind the slowest one."></svg>
-  <div class="floor">
-    <div class="wrap panel">
-      <p class="rate"><strong id="rate">19</strong><span>parcels a minute</span></p>
-      <p id="story" aria-live="polite">This line is jammed. Everything is waiting on Sort, where parcels are read by hand.</p>
-      <p class="cta"><button class="btn" id="fix">Fix Sort</button><button class="btn line" id="pause">Pause</button></p>
+  <canvas id="field" role="img" aria-label="Bands of red, pink and peach that gather into the words Yoishik Rakshit as a neural network learns to write them."></canvas>
+  <div class="dark wrap panel">
+    <div>
+      <p id="story">A small neural network is learning to write my name. It started from random numbers when you opened this page, and it’s training in your browser.</p>
+      <p class="stats"><span>Step <b id="step">0</b></span><span>Match <b id="match">0%</b></span><span><b>10,473</b> numbers to learn</span></p>
     </div>
+    <form id="teach">
+      <label for="word">Teach it a word, or draw on the picture</label>
+      <div><input id="word" maxlength="18" autocomplete="off" spellcheck="false" placeholder="Your name"><button class="btn">Teach</button></div>
+      <div><button type="button" id="forget">Forget everything</button><button type="button" id="pause">Pause</button></div>
+    </form>
   </div>
 </header>
+<section class="band pink intro" aria-label="About">
+  <p class="big">I’m an industrial engineer who builds AI tools. I find what slows an operation down, then build the thing that fixes it.</p>
+  <p class="lead">Building AI agents at Super.com now. Amazon and FedEx Ground before that. Graduating from the University of Toronto in April 2027.</p>
+</section>
 <main>
 <section class="band" id="projects">
   <h2>Projects</h2>
-  <nav class="dock" aria-label="All projects"><a href="#dropoff-lab"><span>Funnels and A/B tests</span></a><a href="#still-cold"><span>Still cold</span></a><a href="#call-auditor"><span>Call audits</span></a><a href="#decision-memo"><span>Decision memo</span></a><a href="#storm-pricing-model"><span>Storm pricing</span></a><a href="#onboarding-desk"><span>Onboarding</span></a><a href="#setback"><span>Setback</span></a><a href="#copilot"><span>Logistics copilot</span></a><a href="#rescue-kit"><span>Rescue kit</span></a><a href="#analytics-assistant"><span>Analytics assistant</span></a><a href="#opticam"><span>OptiCam</span></a><a href="#eyedentify"><span>EyeDentify</span></a><a href="#swapr"><span>Swapr</span></a><a href="#capstone"><span>Hospital capstone</span></a></nav>
+  <nav class="dock" aria-label="All projects"><a href="#dropoff-lab"><canvas aria-hidden="true"></canvas><span>Funnels and A/B tests</span></a><a href="#still-cold"><canvas aria-hidden="true"></canvas><span>Still cold</span></a><a href="#call-auditor"><canvas aria-hidden="true"></canvas><span>Call audits</span></a><a href="#decision-memo"><canvas aria-hidden="true"></canvas><span>Decision memo</span></a><a href="#storm-pricing-model"><canvas aria-hidden="true"></canvas><span>Storm pricing</span></a><a href="#onboarding-desk"><canvas aria-hidden="true"></canvas><span>Onboarding</span></a><a href="#setback"><canvas aria-hidden="true"></canvas><span>Setback</span></a><a href="#copilot"><canvas aria-hidden="true"></canvas><span>Logistics copilot</span></a><a href="#rescue-kit"><canvas aria-hidden="true"></canvas><span>Rescue kit</span></a><a href="#analytics-assistant"><canvas aria-hidden="true"></canvas><span>Analytics assistant</span></a><a href="#opticam"><canvas aria-hidden="true"></canvas><span>OptiCam</span></a><a href="#eyedentify"><canvas aria-hidden="true"></canvas><span>EyeDentify</span></a><a href="#swapr"><canvas aria-hidden="true"></canvas><span>Swapr</span></a><a href="#capstone"><canvas aria-hidden="true"></canvas><span>Hospital capstone</span></a></nav>
 <article id="dropoff-lab"><div class="head"><h3>Drop-off Lab</h3><p class="lead">Finds the step where shoppers give up, works out what to test there, and makes the call on whether a test worked. Load your own CSV and it never leaves your browser.</p></div>
 <div class="body"><dl><div><dt>Problem</dt><dd>A funnel chart shows where people leave. It doesn’t say which step to fix first, how long a test would take, or whether last month’s test really won.</dd></div><div><dt>Approach</dt><dd>It counts visits through each step, then uses the shop’s own traffic to compare tests. On 2.7 million real store events, a product page test would settle in 1.7 weeks and a cart test in 4.2, for the same payoff.</dd></div><div><dt>Safeguard</dt><dd>A result only ships if the groups are even, the whole likely range is a gain and nothing else got worse. The funnel was rebuilt in SQL and the statistics checked against SciPy, and both match.</dd></div><div><dt>Limits</dt><dd>The store and the email test are public data from two different companies, and I ran neither. It expects an even split and doesn’t know your profit margin.</dd></div></dl><div class="chart"><h4>The men’s email more than doubled purchases</h4><div class="bar hit"><span>Men’s email</span><b>1.25%</b><i style="width:100.0%"></i></div><div class="bar"><span>Women’s email</span><b>0.88%</b><i style="width:70.4%"></i></div><div class="bar"><span>No email</span><b>0.57%</b><i style="width:45.6%"></i></div><p>Share of customers who bought within two weeks, in a public test on 64,000 past customers (Hillstrom, 2008). Both emails beat no email, and the men’s beat the women’s.</p></div></div>
 <p class="meta"><span>Personal project, 2026</span><span>JavaScript, SQL, DuckDB, SciPy and statsmodels for checking, Node tests</span><a href="dropoff-lab/">Open the lab</a> <a href="https://github.com/yoishik16/dropoff-lab">Code on GitHub</a></p></article>
@@ -102,12 +104,12 @@
   </dl>
 </section>
 </main>
-<footer class="band yellow" id="contact">
+<footer class="band pink" id="contact">
   <h2>Contact</h2>
   <p class="lead">I’m looking for full-time roles starting after April 2027. Email is the fastest way to reach me.</p>
   <p class="cta"><a class="btn" href="mailto:yoishik16@gmail.com">yoishik16@gmail.com</a><a class="btn line" href="https://linkedin.com/in/yoishik-rakshit">LinkedIn</a><a class="btn line" href="https://github.com/yoishik16">GitHub</a></p>
 </footer>
-<script src="line.js"></script>
+<script src="field.js"></script>
 <script src="map-data.js"></script>
 <script src="map.js"></script>
 </body>
