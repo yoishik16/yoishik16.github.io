@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Cold: reporting a rental with no heat</title>
+<meta name="description" content="An unofficial UX case study and clickable prototype for reporting no heat in a Toronto rental.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="unofficial"><b>Student concept, not a City of Toronto service.</b> To report a real heating problem, call 311.</p>
+<div class="gauge" aria-hidden="true"><i id="mercury"></i><b id="deg">14°</b><span>21°</span></div>
+<main>
+<header>
+<p class="by"><a href="https://yoishik16.github.io/">Yoishik Rakshit</a>, December 2026</p>
+<h1>Still cold.</h1>
+<p class="lead">When a Toronto rental loses its heat, the tenant can ask the City to step in. I redesigned that request so people know which report to make, when someone will come, and what was decided.</p>
+<p class="go"><a class="button" href="prototype/">Try the prototype</a></p>
+<p class="status"><b>Where this stands:</b> the prototype is built from public evidence. I haven’t tested it with tenants yet, so the ideas below that depend on them are marked as assumptions.</p>
+</header>
+
+<section>
+<h2>Why this service</h2>
+<p>Landlords who pay for the heat must keep a rental at 21°C or warmer from October 1 to May 15. If they don’t, a tenant can call 311 and a bylaw officer can order a repair.</p>
+<p>In 2025 the City’s Ombudsman investigated a multi-tenant home where the vital services were cut off. The City’s own rule was a visit within 48 hours. It took more than two weeks, and the City never clearly explained its decision to the tenants. The outage lasted six months. <a href="#s1">[1]</a> <a href="#s2">[2]</a></p>
+<table class="chart"><caption>Tenants made 2,222 heat requests last winter</caption>
+<tbody><!--bars-->
+<tr><th scope="row">October</th><td><i style="width:67.8%"></i></td><td>354</td></tr>
+<tr><th scope="row">November</th><td><i style="width:64.8%"></i></td><td>338</td></tr>
+<tr><th scope="row">December</th><td><i style="width:80.8%"></i></td><td>422</td></tr>
+<tr><th scope="row">January</th><td><i style="width:100.0%"></i></td><td>522</td></tr>
+<tr><th scope="row">February</th><td><i style="width:57.9%"></i></td><td>302</td></tr>
+<tr><th scope="row">March</th><td><i style="width:23.6%"></i></td><td>123</td></tr>
+<tr><th scope="row">April</th><td><i style="width:19.9%"></i></td><td>104</td></tr>
+<tr><th scope="row">May 1 to 15</th><td><i style="width:10.9%"></i></td><td>57</td></tr>
+<!--/bars--></tbody></table>
+<p class="cap">311 requests logged as “Adequate Heat”, October 1, 2025 to May 15, 2026. 53% came in outside Monday to Friday, 9 to 5. Most are marked “Completed”, but the data doesn’t say whether the home got warm. <a href="#s3">[3]</a></p>
+</section>
+
+<section>
+<h2>What goes wrong</h2>
+<ol class="faults">
+<li><h3>The button doesn’t mention heat</h3><p>The City’s page about heat has a “Submit Service Request” button. It opens a request called “No Water, Gas or Power”. Its description lists water, power and gas, but not heat. <a href="#s4">[4]</a></p></li>
+<li><h3>One word changes the wait</h3><p>The City aims to contact you within 24 hours for “no heat” and within five days for “low heat”. That’s on a service standards page, not on the heat page. <a href="#s5">[5]</a></p></li>
+<li><h3>It’s on you to notice a delay</h3><p>If nobody contacts you in time, you can ask for a supervisor. You have to know that, and call 311 again to do it. <a href="#s6">[6]</a></p></li>
+<li><h3>It can close while you’re still cold</h3><p>One tenant told an ACORN survey: “No contact from person investigating. Then a text saying it’s been closed.” ACORN campaigns for tenants and its survey isn’t a random sample, but the Ombudsman also found decisions that were never explained. <a href="#s7">[7]</a></p></li>
+</ol>
+</section>
+
+<section>
+<h2>What I changed</h2>
+<div class="change"><img src="img/kind.png" width="390" height="600" loading="lazy" alt="Prototype screen asking whether there is no heat at all or some heat but still cold, with the City’s contact time under each"><div>
+<h3>Ask about the heat first, and show the wait</h3>
+<p>The first question is “What is the heat doing?” Each answer shows how soon the City aims to contact you, before you choose.</p>
+<p class="trade"><b>Trade-off:</b> some people may pick “no heat” to get a faster reply. I’d rather be open about it and let the officer correct the category.</p></div></div>
+<div class="change"><img src="img/late.png" width="390" height="600" loading="lazy" alt="Prototype screen titled The City is late, with a button to ask a supervisor to step in"><div>
+<h3>Put dates on every step, and admit when one is missed</h3>
+<p>The tracker gives a day and time for each step, not just a status word. When a deadline passes, it says so and offers a supervisor.</p>
+<p class="trade"><b>Trade-off:</b> this makes the City’s delays visible. It only works if staff update each file, which adds work for officers.</p></div></div>
+<div class="change"><img src="img/decision.png" width="390" height="600" loading="lazy" alt="Prototype screen showing what the officer found, what was decided and what to do if you disagree"><div>
+<h3>Give the decision in writing</h3>
+<p>Three short parts: what we found, what we decided, and what to do if you disagree. The Ombudsman said tenants should have had their explanation in writing.</p></div></div>
+<div class="change"><img src="img/fixed.png" width="390" height="600" loading="lazy" alt="Prototype screen asking whether the home is warm now, with buttons for yes and still cold"><div>
+<h3>Ask “Is your home warm now?” before closing</h3>
+<p>“No, still cold” reopens the same report and keeps its history, so nobody starts again from zero.</p>
+<p class="trade"><b>Trade-off:</b> reports stay open longer. A real version needs a time limit for people who never answer.</p></div></div>
+<p>The prototype also writes the message to your landlord, since the City asks you to contact them first, and keeps a list of room temperatures. Those two parts work with your own details today.</p>
+</section>
+
+<section>
+<h2>What I’m assuming</h2>
+<p>I’ll check these in three short conversations with people who rent, then change the design where they prove me wrong.</p>
+<table class="assume"><thead><tr><th>Assumption</th><th>What would change my mind</th><th>Status</th></tr></thead><tbody>
+<tr><td>People can tell “no heat” from “low heat”</td><td>Someone hesitates or picks the wrong one</td><td>Not tested</td></tr>
+<tr><td>A date is more reassuring than a status word</td><td>They ignore the date or don’t believe it</td><td>Not tested</td></tr>
+<tr><td>Tenants will message the landlord first if we write the text</td><td>They’re afraid to, or would call the City first</td><td>Not tested</td></tr>
+<tr><td>People will bother to record a temperature</td><td>They have no thermometer, or skip it</td><td>Not tested</td></tr>
+<tr><td>“The City is late” feels honest, not alarming</td><td>They read it as their report being lost</td><td>Not tested</td></tr>
+</tbody></table>
+</section>
+
+<section>
+<h2>How I’d measure it</h2>
+<ul>
+<li><b>Homes confirmed warm:</b> closed reports where the tenant said yes, out of all closed reports. This is the main one.</li>
+<li><b>Contacted on time:</b> within 24 hours for no heat, within five days for low heat.</li>
+<li><b>Repeat reports:</b> the same address reporting again within 14 days.</li>
+<li><b>Finished reports:</b> people who send one, out of people who start.</li>
+</ul>
+<p>The first three need data the City doesn’t publish today.</p>
+</section>
+
+<section>
+<h2>Limits</h2>
+<ul>
+<li>I read the City’s public pages, but couldn’t load the questions inside its online form. I don’t criticize them here.</li>
+<li>The Ombudsman’s case was one building in 2023. The City has been working on the recommendations since, so some of this may have improved.</li>
+<li>The address, officer visit and results in the prototype are made up. It isn’t connected to 311.</li>
+<li>It’s in English only. The City offers its paper request form in 21 languages, and a real version should match that.</li>
+</ul>
+</section>
+
+<section class="sources">
+<h2>Sources</h2>
+<p>City pages checked December 28, 2026.</p>
+<ol>
+<li id="s1"><a href="https://www.toronto.ca/legdocs/mmis/2025/cc/bgrd/backgroundfile-255330.pdf">Ombudsman Toronto, investigation into a vital services outage, May 2025</a> (paragraphs 77 to 89 and 231 to 244)</li>
+<li id="s2"><a href="https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-286895.pdf">Ombudsman Toronto, 2025 annual report</a> (length of the outage, follow-up)</li>
+<li id="s3"><a href="https://open.toronto.ca/dataset/311-service-requests-customer-initiated/">City of Toronto open data, 311 service requests</a></li>
+<li id="s4"><a href="https://www.toronto.ca/city-government/by-laws-municipal-code/bylaw-enforcement/not-enough-heatother-vital-services/">City of Toronto, heat and other vital services in rental units</a></li>
+<li id="s5"><a href="https://www.toronto.ca/city-government/accountability-operations-customer-service/city-administration/staff-directory-divisions-and-customer-service/municipal-licensing-standards/municipal-licensing-standards-customer-service-standards/">City of Toronto, licensing and standards service times</a></li>
+<li id="s6"><a href="https://www.toronto.ca/community-people/housing-shelter/rental-housing-rights-information/housing-property-standards/apartment-building-standards/rentsafeto-for-tenants/rentsafeto-for-tenants-service-requests-complaints-investigations/">City of Toronto, RentSafeTO complaints and investigations</a></li>
+<li id="s7"><a href="https://www.toronto.ca/legdocs/mmis/2026/cc/comm/communicationfile-210139.pdf">Toronto ACORN, State of Repair Report, March 2026</a></li>
+<li><a href="https://www.toronto.ca/legdocs/municode/1184_497.pdf">Toronto Municipal Code, chapter 497</a> (the 21°C rule)</li>
+</ol>
+</section>
+</main>
+<script>
+// The thermometer climbs from 14° to 21° as you read.
+const m = document.getElementById('mercury'), t = document.getElementById('deg');
+const set = () => { const p = Math.min(1, scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight)); m.style.height = 8 + p * 84 + '%'; t.style.bottom = 8 + p * 84 + '%'; t.textContent = (14 + p * 7).toFixed(0) + '°'; document.body.classList.toggle('warm', p > .97); };
+addEventListener('scroll', set, { passive: true }); addEventListener('resize', set); set();
+</script>
+</body>
+</html>

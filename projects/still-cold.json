@@ -1,0 +1,24 @@
+{
+  "order": 121,
+  "featured": true,
+  "id": "still-cold",
+  "name": "Still Cold",
+  "short": "Still cold",
+  "year": "2026",
+  "summary": "An unofficial redesign of how Toronto tenants report a rental with no heat, with a case study and a prototype you can click through on your phone.",
+  "points": [
+    ["Problem", "The City’s heat page sends tenants to a request called “No Water, Gas or Power”. The City’s Ombudsman found one urgent visit took more than two weeks instead of 48 hours, and the decision was never clearly explained."],
+    ["Approach", "I traced the process through City pages, the Ombudsman’s report, a tenant survey and 311 open data, then designed around the four points where it lets people down."],
+    ["Design", "Every step has a date, a missed deadline is admitted, decisions come in writing, and a report can’t close until the tenant is asked “Is your home warm now?”"],
+    ["Limits", "It’s a student concept, not a City service, and it sends nothing. It hasn’t been tested with tenants yet, so the case study lists what is still an assumption."]
+  ],
+  "chart": {
+    "title": "Heat requests to 311 peak in January",
+    "unit": "",
+    "bars": [["October", 354], ["November", 338], ["December", 422], ["January", 522, 1], ["February", 302], ["March", 123], ["April", 104], ["May 1 to 15", 57]],
+    "note": "2,222 “Adequate Heat” requests, October 2025 to May 15, 2026. City of Toronto open data."
+  },
+  "stack": "Desk research, service design, prototyping, JavaScript, Python, Playwright",
+  "context": "Personal project",
+  "links": [["Read the case study", "still-cold/"], ["Try the prototype", "still-cold/prototype/"]]
+}
