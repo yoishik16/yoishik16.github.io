@@ -14,7 +14,7 @@
   ],
   "stack": "JavaScript, logistic regression, Python, statsmodels and SciPy for checking, Node tests",
   "context": "Personal project",
-  "links": [["Open the checker", "side-by-side/"], ["Code on GitHub", "https://github.com/yoishik16/yoishik16.github.io/tree/main/side-by-side"]],
+  "links": [["Open the checker", "side-by-side/"], ["Code on GitHub", "https://github.com/yoishik16/side-by-side"]],
   "chart": {
     "title": "Files explain a little over half the gap",
     "unit": "%",
