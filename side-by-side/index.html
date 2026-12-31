@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Side by Side</title>
+<meta name="description" content="Check whether similar loan applications got the same answer. Runs in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M1 8h6l2 3h6v15H1z' fill='%2317324d'/%3E%3Cpath d='M17 8h6l2 3h6v15H17z' fill='%23b3261e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Side by Side</h1><p>Did similar loan files get the same answer?</p></header>
+<main>
+  <section id="source" aria-label="Loan file"></section>
+  <section id="setup" aria-label="Set up your file" hidden></section>
+  <p id="status" role="status"></p>
+  <div id="result"><noscript>This page needs JavaScript to read your file.</noscript></div>
+</main>
+<footer><p>Your file is read in this browser tab and never uploaded. By <a href="https://yoishik16.github.io/">Yoishik Rakshit</a>. <a href="https://github.com/yoishik16/yoishik16.github.io/tree/main/side-by-side">Code and method</a></p></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

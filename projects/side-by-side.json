@@ -1,0 +1,24 @@
+{
+  "order": 124,
+  "featured": true,
+  "id": "side-by-side",
+  "name": "Side by Side",
+  "short": "Fair lending check",
+  "year": "2026",
+  "summary": "Checks whether similar loan applicants got the same answer, then finds the files a person should read. Load your own CSV and it never leaves your browser.",
+  "points": [
+    ["Problem", "A lender approves one group less often than another. That could be the files, or it could be how people were treated, and an approval rate can’t tell you which."],
+    ["Approach", "It works out how much of a gap the files explain, then pairs each denied applicant with someone approved on a file that was no stronger. Since July 2026 the main U.S. credit rule turns on how similar applicants were treated, so the pairs matter most."],
+    ["Safeguard", "On 500 invented fair lenders where one group had weaker files, a plain rate comparison raised a false alarm every time. This raised 15. It caught all 500 that had a bias of about 8 points."],
+    ["Limits", "Public mortgage data has no credit scores, so what’s left unexplained is a reason to look closer. It doesn’t show discrimination."]
+  ],
+  "stack": "JavaScript, logistic regression, Python, statsmodels and SciPy for checking, Node tests",
+  "context": "Personal project",
+  "links": [["Open the checker", "side-by-side/"], ["Code on GitHub", "https://github.com/yoishik16/yoishik16.github.io/tree/main/side-by-side"]],
+  "chart": {
+    "title": "Files explain a little over half the gap",
+    "unit": "%",
+    "bars": [["White applicants, approved", 95.0], ["Black applicants, expected", 89.4], ["Black applicants, approved", 84.8, 1]],
+    "note": "Conventional home purchase loans in Charlotte, NC, 2025, from public records. Expected is the approval rate if the same files were treated like White applicants’ files."
+  }
+}
