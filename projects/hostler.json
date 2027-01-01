@@ -14,7 +14,7 @@
   ],
   "stack": "JavaScript, discrete-event simulation, SQL, DXF drawing export, Node tests",
   "context": "Personal project",
-  "links": [["Plan a yard", "hostler/"]],
+  "links": [["Plan a yard", "hostler/"], ["Code on GitHub", "https://github.com/yoishik16/hostler"]],
   "chart": {
     "title": "Docking by need takes the fewest doors",
     "unit": " doors",
