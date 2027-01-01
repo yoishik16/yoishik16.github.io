@@ -1,0 +1,24 @@
+{
+  "order": 125,
+  "featured": true,
+  "id": "hostler",
+  "name": "Hostler",
+  "short": "Trailer yard planner",
+  "year": "2027",
+  "summary": "Sizes a trailer yard that feeds a production line, then runs it day by day to see if the line stays supplied. Use your own parts list.",
+  "points": [
+    ["Problem", "Some plants keep parts on trailers in the yard and skip the warehouse. Get the number of spots, doors or drivers wrong, or dock the wrong trailer, and the line stops."],
+    ["Approach", "It picks a delivery method for each part, spreads the delivery windows, and simulates late trucks, yard moves and blocked doors. Then it shrinks the yard until the line would start to suffer."],
+    ["Result", "On an invented plant with 110 trailers a day, docking whichever part runs out first needed 12 doors. First come, first served needed 16 to keep the line running about as well."],
+    ["Limits", "It matches known queueing formulas but hasn’t been compared with a real yard. Turning paths, weather, breaks and costs are left out."]
+  ],
+  "stack": "JavaScript, discrete-event simulation, SQL, DXF drawing export, Node tests",
+  "context": "Personal project",
+  "links": [["Plan a yard", "hostler/"]],
+  "chart": {
+    "title": "Docking by need takes the fewest doors",
+    "unit": " doors",
+    "bars": [["Part that runs out first", 12, 1], ["First come, one per part", 16], ["First come, any free door", 26]],
+    "note": "Smallest yard found under each rule on the example plant, all held to the same standard for keeping the line running."
+  }
+}
